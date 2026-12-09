@@ -1,0 +1,19 @@
+# macOS / Editor
+.DS_Store
+.vscode/
+
+# Backend
+backend/.venv/
+backend/__pycache__/
+backend/*.pyc
+backend/*.db
+backend/.env
+backend/.secret_key
+backend/models/
+
+# Frontend
+frontend/node_modules/
+frontend/dist/
+frontend/.env
+frontend/.env.local
+CropGuard_Hackathon_Pitch.pptx

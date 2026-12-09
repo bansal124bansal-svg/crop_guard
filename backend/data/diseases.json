@@ -1,0 +1,1774 @@
+{
+  "label_map": {
+    "Apple___Apple_scab": "Apple Scab",
+    "Apple___Black_rot": "Apple with Black Rot",
+    "Apple___Cedar_apple_rust": "Cedar Apple Rust",
+    "Apple___healthy": "Healthy Apple",
+    "Blueberry___healthy": "Healthy Blueberry Plant",
+    "Cherry_(including_sour)___Powdery_mildew": "Cherry with Powdery Mildew",
+    "Cherry_(including_sour)___healthy": "Healthy Cherry Plant",
+    "Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot": "Corn (Maize) with Cercospora and Gray Leaf Spot",
+    "Corn_(maize)___Common_rust_": "Corn (Maize) with Common Rust",
+    "Corn_(maize)___Northern_Leaf_Blight": "Corn (Maize) with Northern Leaf Blight",
+    "Corn_(maize)___healthy": "Healthy Corn (Maize) Plant",
+    "Grape___Black_rot": "Grape with Black Rot",
+    "Grape___Esca_(Black_Measles)": "Grape with Esca (Black Measles)",
+    "Grape___Leaf_blight_(Isariopsis_Leaf_Spot)": "Grape with Isariopsis Leaf Spot",
+    "Grape___healthy": "Healthy Grape Plant",
+    "Orange___Haunglongbing_(Citrus_greening)": "Orange with Citrus Greening",
+    "Peach___Bacterial_spot": "Peach with Bacterial Spot",
+    "Peach___healthy": "Healthy Peach Plant",
+    "Pepper,_bell___Bacterial_spot": "Bell Pepper with Bacterial Spot",
+    "Pepper,_bell___healthy": "Healthy Bell Pepper Plant",
+    "Potato___Early_blight": "Potato with Early Blight",
+    "Potato___Late_blight": "Potato with Late Blight",
+    "Potato___healthy": "Healthy Potato Plant",
+    "Raspberry___healthy": "Healthy Raspberry Plant",
+    "Soybean___healthy": "Healthy Soybean Plant",
+    "Squash___Powdery_mildew": "Squash with Powdery Mildew",
+    "Strawberry___Leaf_scorch": "Strawberry with Leaf Scorch",
+    "Strawberry___healthy": "Healthy Strawberry Plant",
+    "Tomato___Bacterial_spot": "Tomato with Bacterial Spot",
+    "Tomato___Early_blight": "Tomato with Early Blight",
+    "Tomato___Late_blight": "Tomato with Late Blight",
+    "Tomato___Leaf_Mold": "Tomato with Leaf Mold",
+    "Tomato___Septoria_leaf_spot": "Tomato with Septoria Leaf Spot",
+    "Tomato___Spider_mites Two-spotted_spider_mite": "Tomato with Spider Mites or Two-spotted Spider Mite",
+    "Tomato___Target_Spot": "Tomato with Target Spot",
+    "Tomato___Tomato_Yellow_Leaf_Curl_Virus": "Tomato Yellow Leaf Curl Virus",
+    "Tomato___Tomato_mosaic_virus": "Tomato Mosaic Virus",
+    "Tomato___healthy": "Healthy Tomato Plant"
+  },
+  "severity_labels": {
+    "en": {
+      "none": "Healthy",
+      "low": "Watch",
+      "moderate": "Treat soon",
+      "high": "Act this week",
+      "urgent": "Act today"
+    },
+    "hi": {
+      "none": "स्वस्थ",
+      "low": "निगरानी रखें",
+      "moderate": "जल्द उपचार करें",
+      "high": "इस सप्ताह कार्रवाई करें",
+      "urgent": "आज ही कार्रवाई करें"
+    }
+  },
+  "diseases": {
+    "en": {
+      "Apple Scab": {
+        "crop": "Apple",
+        "disease": "Apple Scab",
+        "healthy": false,
+        "severity": "moderate",
+        "cause": "The fungus Venturia inaequalis, which spreads in cool, wet spring weather.",
+        "agent": "The closest match is apple scab. It marks leaves with olive spots and fruit with rough, corky patches.",
+        "symptoms": [
+          "Olive-green or brown spots on leaves",
+          "Leaves yellow and drop early",
+          "Rough scabs on the fruit skin"
+        ],
+        "precautions": [
+          "Rake and remove fallen leaves so the fungus cannot overwinter under the tree.",
+          "Prune for an open canopy so leaves dry quickly after rain.",
+          "Plant scab-resistant varieties when you add new trees.",
+          "Do not wet the foliage when you irrigate."
+        ],
+        "treatment": [
+          "Pick off badly spotted leaves during the season and bin them. Do not compost them.",
+          "If scab returns every spring, orchards usually protect new growth from green tip until early fruit set. Ask a local extension office which product is allowed where you live, and follow the label.",
+          "One bad season rarely kills the tree. Sanitation is what makes the next spring cleaner."
+        ]
+      },
+      "Apple with Black Rot": {
+        "crop": "Apple",
+        "disease": "Black Rot",
+        "healthy": false,
+        "severity": "high",
+        "cause": "The fungus Botryosphaeria obtusa. It also causes frogeye leaf spot and cankers on wood.",
+        "agent": "The closest match is black rot on apple. It often starts as a purple-edged leaf spot and can rot fruit from the blossom end.",
+        "symptoms": [
+          "Round leaf spots with a purple edge and tan center",
+          "Brown fruit rot, often at the blossom end",
+          "Sunken cankers on twigs"
+        ],
+        "precautions": [
+          "Remove mummified fruit from the tree and the ground. Those dried fruits carry the fungus.",
+          "Prune out dead wood and cankers in dry weather.",
+          "Keep the canopy open and avoid wounding the bark."
+        ],
+        "treatment": [
+          "Bin infected fruit and prunings. Do not leave them in the orchard.",
+          "A dormant clean-up plus protection during bloom is the usual orchard approach. Confirm the product with a local advisor.",
+          "Watch neighboring trees. Black rot spreads from old infections."
+        ]
+      },
+      "Cedar Apple Rust": {
+        "crop": "Apple",
+        "disease": "Cedar Apple Rust",
+        "healthy": false,
+        "severity": "moderate",
+        "cause": "The fungus Gymnosporangium juniperi-virginianae. It needs both apple and juniper or cedar nearby.",
+        "agent": "The closest match is cedar apple rust. Bright yellow-orange leaf spots are the usual sign, and the fungus also lives on nearby junipers.",
+        "symptoms": [
+          "Yellow-orange spots on the upper leaf",
+          "Small tube-like growths on the underside later in the season",
+          "Spots on fruit in heavy years"
+        ],
+        "precautions": [
+          "If you can, remove wild junipers and eastern red cedar within a few hundred meters of the apples.",
+          "Choose rust-resistant apple varieties.",
+          "Rake fallen spotted leaves."
+        ],
+        "treatment": [
+          "On a backyard tree, rust usually hurts the look of the leaves more than the crop. Resistant varieties are the lasting fix.",
+          "Commercial blocks often spray from pink bud through early summer. Ask locally before you buy a fungicide."
+        ]
+      },
+      "Healthy Apple": {
+        "crop": "Apple",
+        "disease": "Healthy",
+        "healthy": true,
+        "severity": "none",
+        "cause": "No disease pattern was found on this leaf.",
+        "agent": "This apple leaf looks healthy. I do not see a clear spot, mold, rust, or virus pattern.",
+        "symptoms": [
+          "Even green color",
+          "No spreading spots, powder, or wilt in this photo"
+        ],
+        "precautions": [
+          "Thin crowded branches in winter so the spring canopy stays dry.",
+          "Water the soil, not the leaves, and water in the morning so plants dry by evening.",
+          "Leave enough space between plants for air to move.",
+          "Look over the lower leaves twice a week. Most diseases start there."
+        ],
+        "treatment": [
+          "No spray is needed. Keep the current care routine and remove any leaf that starts to spot."
+        ]
+      },
+      "Healthy Blueberry Plant": {
+        "crop": "Blueberry",
+        "disease": "Healthy",
+        "healthy": true,
+        "severity": "none",
+        "cause": "No disease pattern was found on this leaf.",
+        "agent": "This blueberry leaf looks healthy. I do not see a clear spot, mold, rust, or virus pattern.",
+        "symptoms": [
+          "Even green color",
+          "No spreading spots, powder, or wilt in this photo"
+        ],
+        "precautions": [
+          "Keep the soil acidic and mulched, and prune out the oldest canes each winter.",
+          "Water the soil, not the leaves, and water in the morning so plants dry by evening.",
+          "Leave enough space between plants for air to move.",
+          "Look over the lower leaves twice a week. Most diseases start there."
+        ],
+        "treatment": [
+          "No spray is needed. Keep the current care routine and remove any leaf that starts to spot."
+        ]
+      },
+      "Cherry with Powdery Mildew": {
+        "crop": "Cherry",
+        "disease": "Powdery Mildew",
+        "healthy": false,
+        "severity": "moderate",
+        "cause": "A powdery mildew fungus, often Podosphaera, favored by warm days, cool nights, and shade.",
+        "agent": "The closest match is powdery mildew on cherry. Leaves look dusted with white flour, then curl and dry.",
+        "symptoms": [
+          "White powder on young leaves",
+          "Curled or pale leaves",
+          "Fruit may show faint russeting"
+        ],
+        "precautions": [
+          "Give the tree full sun and an open shape.",
+          "Do not crowd cherries against a wall or fence.",
+          "Remove heavily coated shoots when you first see them."
+        ],
+        "treatment": [
+          "Sulfur or potassium bicarbonate are common home-garden options where they are labeled for cherry. Do not spray sulfur in hot weather, and never mix it with oil.",
+          "Stop overhead watering. Dry leaves get less mildew."
+        ]
+      },
+      "Healthy Cherry Plant": {
+        "crop": "Cherry",
+        "disease": "Healthy",
+        "healthy": true,
+        "severity": "none",
+        "cause": "No disease pattern was found on this leaf.",
+        "agent": "This cherry leaf looks healthy. I do not see a clear spot, mold, rust, or virus pattern.",
+        "symptoms": [
+          "Even green color",
+          "No spreading spots, powder, or wilt in this photo"
+        ],
+        "precautions": [
+          "Prune in dry weather and keep the center of the tree open.",
+          "Water the soil, not the leaves, and water in the morning so plants dry by evening.",
+          "Leave enough space between plants for air to move.",
+          "Look over the lower leaves twice a week. Most diseases start there."
+        ],
+        "treatment": [
+          "No spray is needed. Keep the current care routine and remove any leaf that starts to spot."
+        ]
+      },
+      "Corn (Maize) with Cercospora and Gray Leaf Spot": {
+        "crop": "Corn",
+        "disease": "Gray Leaf Spot",
+        "healthy": false,
+        "severity": "moderate",
+        "cause": "The fungus Cercospora zeae-maydis. It survives in corn residue and likes long humid nights.",
+        "agent": "The closest match is gray leaf spot on corn. Lesions are long, rectangular, and gray-tan, bounded by the leaf veins.",
+        "symptoms": [
+          "Narrow rectangular tan or gray lesions",
+          "Spots stay between the veins",
+          "Lower leaves dry out first"
+        ],
+        "precautions": [
+          "Rotate out of corn for at least a year where you can.",
+          "Bury or remove last year's residue before the next planting.",
+          "Choose a hybrid rated tolerant of gray leaf spot.",
+          "Avoid very dense planting, which holds humidity in the canopy."
+        ],
+        "treatment": [
+          "In a home plot, rotation and residue cleanup do more than a spray.",
+          "Field corn is sometimes sprayed around tasseling if the lesions are climbing fast. A crop advisor should make that call."
+        ]
+      },
+      "Corn (Maize) with Common Rust": {
+        "crop": "Corn",
+        "disease": "Common Rust",
+        "healthy": false,
+        "severity": "low",
+        "cause": "The fungus Puccinia sorghi. Spores blow in on the wind. It prefers cool, damp weather.",
+        "agent": "The closest match is common rust on corn. You will see small cinnamon-brown pustules that rub off on your finger.",
+        "symptoms": [
+          "Raised brown pustules on both sides of the leaf",
+          "Powder that rubs off",
+          "Leaves stay green between the pustules"
+        ],
+        "precautions": [
+          "Plant a rust-tolerant hybrid if rust shows up every year.",
+          "Do not work in the crop while leaves are wet.",
+          "Keep plants well fed. Stressed corn shows more damage."
+        ],
+        "treatment": [
+          "Common rust often arrives late and does little harm to a strong crop. Watch whether new leaves stay clean.",
+          "A fungicide is rarely worth it in a garden. In a commercial field, spray only if pustules are spreading before tassel."
+        ]
+      },
+      "Corn (Maize) with Northern Leaf Blight": {
+        "crop": "Corn",
+        "disease": "Northern Leaf Blight",
+        "healthy": false,
+        "severity": "high",
+        "cause": "The fungus Exserohilum turcicum. Long cigar-shaped lesions follow warm, humid weather.",
+        "agent": "The closest match is northern leaf blight. The lesions are long, gray-green, and shaped like cigars, starting on lower leaves.",
+        "symptoms": [
+          "Long elliptical gray-green or tan lesions",
+          "Lower leaves blight first",
+          "In severe cases the whole plant looks burned"
+        ],
+        "precautions": [
+          "Rotate crops and chop or bury infected residue.",
+          "Use a resistant hybrid next season. This is the most reliable protection.",
+          "Avoid irrigation that keeps the canopy wet overnight."
+        ],
+        "treatment": [
+          "Remove and destroy badly blighted garden plants at the end of the season.",
+          "Commercial fields sometimes get a fungicide at tassel if lesions are already on the ear leaf. Get local advice before spraying."
+        ]
+      },
+      "Healthy Corn (Maize) Plant": {
+        "crop": "Corn",
+        "disease": "Healthy",
+        "healthy": true,
+        "severity": "none",
+        "cause": "No disease pattern was found on this leaf.",
+        "agent": "This corn leaf looks healthy. I do not see a clear spot, mold, rust, or virus pattern.",
+        "symptoms": [
+          "Even green color",
+          "No spreading spots, powder, or wilt in this photo"
+        ],
+        "precautions": [
+          "Rotate corn with beans or another crop so leaf diseases do not build up in the residue.",
+          "Water the soil, not the leaves, and water in the morning so plants dry by evening.",
+          "Leave enough space between plants for air to move.",
+          "Look over the lower leaves twice a week. Most diseases start there."
+        ],
+        "treatment": [
+          "No spray is needed. Keep the current care routine and remove any leaf that starts to spot."
+        ]
+      },
+      "Grape with Black Rot": {
+        "crop": "Grape",
+        "disease": "Black Rot",
+        "healthy": false,
+        "severity": "high",
+        "cause": "The fungus Phyllosticta ampelicida (black rot). It infects during warm, wet spells from bud break through early fruit.",
+        "agent": "The closest match is black rot on grape. Leaf spots are tan with a dark ring, and fruit shrivels into hard black mummies.",
+        "symptoms": [
+          "Tan leaf spots with a dark border and tiny black dots",
+          "Brown rot on berries that turns into black mummies",
+          "Shoots can crack in bad years"
+        ],
+        "precautions": [
+          "Pick mummies off the vine and the ground. They release spores next spring.",
+          "Train and leaf-pull so clusters dry after rain.",
+          "Do not let weeds climb into the fruit zone."
+        ],
+        "treatment": [
+          "Sanitation plus canopy management stops most backyard infections.",
+          "If you have lost fruit before, protect new growth from just before bloom until the berries change color. Use a product labeled for grape black rot and follow the label."
+        ]
+      },
+      "Grape with Esca (Black Measles)": {
+        "crop": "Grape",
+        "disease": "Esca",
+        "healthy": false,
+        "severity": "high",
+        "cause": "A trunk-disease complex of wood fungi. Spores enter through pruning wounds.",
+        "agent": "The closest match is esca, also called black measles. Leaves show tiger stripes of yellow and red, and berries can speckle.",
+        "symptoms": [
+          "Tiger-stripe yellow or red bands between the veins",
+          "Dark speckling on berries",
+          "The vine may suddenly wilt in hot weather"
+        ],
+        "precautions": [
+          "Prune in dry weather, late in winter, and avoid large cuts just before rain.",
+          "Mark vines that show symptoms. Do not take cuttings from them.",
+          "Disinfect tools when you move from a sick vine to a healthy one."
+        ],
+        "treatment": [
+          "There is no spray that cures wood already infected. Cut back to healthy wood if a cordon is dying, and renew the vine from a clean shoot.",
+          "Remove and burn dead arms. Leaving them in the vineyard keeps the fungi nearby.",
+          "Ask a viticulture advisor before you try trunk surgery. Timing matters."
+        ]
+      },
+      "Grape with Isariopsis Leaf Spot": {
+        "crop": "Grape",
+        "disease": "Leaf Blight",
+        "healthy": false,
+        "severity": "moderate",
+        "cause": "The fungus Pseudocercospora vitis, which causes grape leaf blight in warm, wet canopies.",
+        "agent": "The closest match is grape leaf blight. Irregular brown spots grow and the leaf dries from the edge.",
+        "symptoms": [
+          "Irregular brown leaf spots",
+          "Leaves dry from the margin inward",
+          "Heavy cases defoliate the vine before harvest"
+        ],
+        "precautions": [
+          "Open the canopy so leaves dry within a few hours of rain.",
+          "Remove fallen leaves at the end of the season.",
+          "Avoid late overhead irrigation."
+        ],
+        "treatment": [
+          "The same canopy work that limits black rot also limits this blight.",
+          "If the vineyard has a history of early defoliation, include a labeled grape fungicide in the summer program and follow the label."
+        ]
+      },
+      "Healthy Grape Plant": {
+        "crop": "Grape",
+        "disease": "Healthy",
+        "healthy": true,
+        "severity": "none",
+        "cause": "No disease pattern was found on this leaf.",
+        "agent": "This grape leaf looks healthy. I do not see a clear spot, mold, rust, or virus pattern.",
+        "symptoms": [
+          "Even green color",
+          "No spreading spots, powder, or wilt in this photo"
+        ],
+        "precautions": [
+          "Shoot-position and leaf-pull around the clusters so fruit dries after rain.",
+          "Water the soil, not the leaves, and water in the morning so plants dry by evening.",
+          "Leave enough space between plants for air to move.",
+          "Look over the lower leaves twice a week. Most diseases start there."
+        ],
+        "treatment": [
+          "No spray is needed. Keep the current care routine and remove any leaf that starts to spot."
+        ]
+      },
+      "Orange with Citrus Greening": {
+        "crop": "Citrus",
+        "disease": "Citrus Greening",
+        "healthy": false,
+        "severity": "urgent",
+        "cause": "A bacterium, Candidatus Liberibacter, spread by the Asian citrus psyllid. There is no cure.",
+        "agent": "The closest match is citrus greening, also called huanglongbing. Blotchy yellow leaves and lopsided bitter fruit are the classic signs. This disease is regulated in many regions.",
+        "symptoms": [
+          "Blotchy yellow mottling that is not the same on both sides of the midrib",
+          "Lopsided, bitter fruit that stays partly green",
+          "The tree thins and dies back over a few seasons"
+        ],
+        "precautions": [
+          "Do not move citrus trees, budwood, or cuttings off your property.",
+          "Check new leaves for psyllids: tiny insects that sit at an angle and leave waxy curls.",
+          "Buy trees only from a certified nursery."
+        ],
+        "treatment": [
+          "There is no home treatment that clears greening from a tree.",
+          "Contact your local agriculture department or extension office and ask about huanglongbing reporting where you live. Some regions require removal.",
+          "Controlling the psyllid on neighboring healthy trees is how communities slow the spread."
+        ]
+      },
+      "Peach with Bacterial Spot": {
+        "crop": "Peach",
+        "disease": "Bacterial Spot",
+        "healthy": false,
+        "severity": "high",
+        "cause": "The bacterium Xanthomonas arboricola pv. pruni. It spreads in wind-blown rain and likes warm, wet springs.",
+        "agent": "The closest match is bacterial spot on peach. Leaves get angular dark spots, then shot-holes, and fruit gets cracked pits.",
+        "symptoms": [
+          "Small angular dark spots on leaves",
+          "The center of a spot falls out, leaving a shot-hole",
+          "Fruit spots crack and deepen"
+        ],
+        "precautions": [
+          "Plant resistant varieties. This matters more than any spray.",
+          "Do not prune or handle trees while they are wet.",
+          "Avoid overhead irrigation.",
+          "Keep trees vigorous but not over-fertilized with nitrogen. Soft growth gets more spot."
+        ],
+        "treatment": [
+          "Copper during dormancy is a common orchard practice, but copper can injure peach leaves if it is used too late. Follow a local peach guide.",
+          "Remove badly cankered twigs in dry weather.",
+          "Fruit from a lightly spotted tree is still usable if you cut away the pits."
+        ]
+      },
+      "Healthy Peach Plant": {
+        "crop": "Peach",
+        "disease": "Healthy",
+        "healthy": true,
+        "severity": "none",
+        "cause": "No disease pattern was found on this leaf.",
+        "agent": "This peach leaf looks healthy. I do not see a clear spot, mold, rust, or virus pattern.",
+        "symptoms": [
+          "Even green color",
+          "No spreading spots, powder, or wilt in this photo"
+        ],
+        "precautions": [
+          "Prune peaches every year in dry weather so the center stays open and leaves dry fast.",
+          "Water the soil, not the leaves, and water in the morning so plants dry by evening.",
+          "Leave enough space between plants for air to move.",
+          "Look over the lower leaves twice a week. Most diseases start there."
+        ],
+        "treatment": [
+          "No spray is needed. Keep the current care routine and remove any leaf that starts to spot."
+        ]
+      },
+      "Bell Pepper with Bacterial Spot": {
+        "crop": "Pepper",
+        "disease": "Bacterial Spot",
+        "healthy": false,
+        "severity": "high",
+        "cause": "Xanthomonas bacteria, often carried on seed and splashed from leaf to leaf by rain.",
+        "agent": "The closest match is bacterial spot on bell pepper. Leaves show water-soaked spots that turn brown, and fruit gets raised scabs.",
+        "symptoms": [
+          "Water-soaked spots that turn brown with a yellow halo",
+          "Leaves drop, starting low on the plant",
+          "Raised rough spots on the fruit"
+        ],
+        "precautions": [
+          "Buy clean seed or certified transplants. Do not save seed from a spotted crop.",
+          "Do not work the plants while they are wet.",
+          "Use mulch so rain does not splash soil onto the leaves.",
+          "Rotate peppers and tomatoes out of that bed for two seasons."
+        ],
+        "treatment": [
+          "Remove the worst plants and bin them. The bacteria spread quickly down a wet row.",
+          "Copper sprays can slow new spots in a commercial crop, but they will not cure leaves that are already infected. Follow the label.",
+          "Next year, start with resistant varieties if they exist for your pepper type."
+        ]
+      },
+      "Healthy Bell Pepper Plant": {
+        "crop": "Pepper",
+        "disease": "Healthy",
+        "healthy": true,
+        "severity": "none",
+        "cause": "No disease pattern was found on this leaf.",
+        "agent": "This pepper leaf looks healthy. I do not see a clear spot, mold, rust, or virus pattern.",
+        "symptoms": [
+          "Even green color",
+          "No spreading spots, powder, or wilt in this photo"
+        ],
+        "precautions": [
+          "Stake plants and mulch the bed so soil does not splash onto the leaves.",
+          "Water the soil, not the leaves, and water in the morning so plants dry by evening.",
+          "Leave enough space between plants for air to move.",
+          "Look over the lower leaves twice a week. Most diseases start there."
+        ],
+        "treatment": [
+          "No spray is needed. Keep the current care routine and remove any leaf that starts to spot."
+        ]
+      },
+      "Potato with Early Blight": {
+        "crop": "Potato",
+        "disease": "Early Blight",
+        "healthy": false,
+        "severity": "moderate",
+        "cause": "The fungus Alternaria solani. It prefers older, stressed plants and warm humid weather.",
+        "agent": "The closest match is early blight on potato. Look for brown target spots with rings, usually on the older lower leaves.",
+        "symptoms": [
+          "Brown spots with concentric rings",
+          "A yellow halo around the spot",
+          "Lower, older leaves fail first"
+        ],
+        "precautions": [
+          "Rotate potatoes and tomatoes. Do not plant them in the same bed two years running.",
+          "Mulch so spores in the soil do not splash up.",
+          "Keep plants evenly watered and fed. Hungry plants get early blight sooner.",
+          "Remove volunteer potato plants."
+        ],
+        "treatment": [
+          "Clip off the worst lower leaves and bin them.",
+          "If spots are climbing toward the new growth, a garden fungicide labeled for early blight can protect the leaves that are still clean. It will not repair spotted leaves.",
+          "Harvest carefully and do not store tubers with cuts. Early blight can also mark the skin."
+        ]
+      },
+      "Potato with Late Blight": {
+        "crop": "Potato",
+        "disease": "Late Blight",
+        "healthy": false,
+        "severity": "urgent",
+        "cause": "The water mold Phytophthora infestans. In cool wet weather it can destroy a planting in a few days.",
+        "agent": "The closest match is late blight on potato. This is urgent. Lesions look water-soaked, and in humid weather a white mold grows on the underside of the leaf.",
+        "symptoms": [
+          "Large water-soaked blotches on leaves and stems",
+          "White fuzzy growth on the underside in the morning",
+          "The plant collapses and the tubers rot brown inside"
+        ],
+        "precautions": [
+          "Destroy infected plants. Do not compost them and do not leave them in the row.",
+          "Keep potato foliage dry. Stop overhead watering.",
+          "Plant certified seed potatoes, never tubers from a blighted crop.",
+          "Separate potatoes from tomatoes. The same pathogen infects both."
+        ],
+        "treatment": [
+          "Bag the infected tops and put them in the trash the same day. Spores move on wind and rain.",
+          "If neighbors grow potatoes or tomatoes, tell them. Late blight is a community problem.",
+          "A protectant fungicide only helps plants that are not yet infected, and only if you start before the next wet spell. Ask an extension office what is permitted locally.",
+          "Wait a couple of weeks after the tops die before you dig, and discard any tuber with brown flesh."
+        ]
+      },
+      "Healthy Potato Plant": {
+        "crop": "Potato",
+        "disease": "Healthy",
+        "healthy": true,
+        "severity": "none",
+        "cause": "No disease pattern was found on this leaf.",
+        "agent": "This potato leaf looks healthy. I do not see a clear spot, mold, rust, or virus pattern.",
+        "symptoms": [
+          "Even green color",
+          "No spreading spots, powder, or wilt in this photo"
+        ],
+        "precautions": [
+          "Hill soil over the tubers and use certified seed so blight and scab are less likely.",
+          "Water the soil, not the leaves, and water in the morning so plants dry by evening.",
+          "Leave enough space between plants for air to move.",
+          "Look over the lower leaves twice a week. Most diseases start there."
+        ],
+        "treatment": [
+          "No spray is needed. Keep the current care routine and remove any leaf that starts to spot."
+        ]
+      },
+      "Healthy Raspberry Plant": {
+        "crop": "Raspberry",
+        "disease": "Healthy",
+        "healthy": true,
+        "severity": "none",
+        "cause": "No disease pattern was found on this leaf.",
+        "agent": "This raspberry leaf looks healthy. I do not see a clear spot, mold, rust, or virus pattern.",
+        "symptoms": [
+          "Even green color",
+          "No spreading spots, powder, or wilt in this photo"
+        ],
+        "precautions": [
+          "Remove fruited canes after harvest so next year's canes have air and light.",
+          "Water the soil, not the leaves, and water in the morning so plants dry by evening.",
+          "Leave enough space between plants for air to move.",
+          "Look over the lower leaves twice a week. Most diseases start there."
+        ],
+        "treatment": [
+          "No spray is needed. Keep the current care routine and remove any leaf that starts to spot."
+        ]
+      },
+      "Healthy Soybean Plant": {
+        "crop": "Soybean",
+        "disease": "Healthy",
+        "healthy": true,
+        "severity": "none",
+        "cause": "No disease pattern was found on this leaf.",
+        "agent": "This soybean leaf looks healthy. I do not see a clear spot, mold, rust, or virus pattern.",
+        "symptoms": [
+          "Even green color",
+          "No spreading spots, powder, or wilt in this photo"
+        ],
+        "precautions": [
+          "Rotate soybeans with a grass crop and avoid working the field while leaves are wet.",
+          "Water the soil, not the leaves, and water in the morning so plants dry by evening.",
+          "Leave enough space between plants for air to move.",
+          "Look over the lower leaves twice a week. Most diseases start there."
+        ],
+        "treatment": [
+          "No spray is needed. Keep the current care routine and remove any leaf that starts to spot."
+        ]
+      },
+      "Squash with Powdery Mildew": {
+        "crop": "Squash",
+        "disease": "Powdery Mildew",
+        "healthy": false,
+        "severity": "moderate",
+        "cause": "Powdery mildew fungi, common on squash and cucumber once nights turn cool and leaves stay crowded.",
+        "agent": "The closest match is powdery mildew on squash. White powder starts on older leaves, then those leaves yellow and die.",
+        "symptoms": [
+          "White powdery patches, usually on the upper leaf first",
+          "Older leaves yellow and crisp",
+          "Fruit may sunburn after the canopy thins"
+        ],
+        "precautions": [
+          "Space plants so leaves do not sit on top of each other.",
+          "Grow mildew-tolerant varieties next time.",
+          "Water at the base in the morning.",
+          "Remove the oldest coated leaves so spores have less tissue to colonize."
+        ],
+        "treatment": [
+          "Potassium bicarbonate, horticultural oil, or wettable sulfur can slow mildew when the label allows them on squash. Do not spray sulfur when it is hotter than about 32°C, and do not mix sulfur with oil.",
+          "The fruit is still edible. Keep the remaining leaves alive long enough to finish the crop."
+        ]
+      },
+      "Strawberry with Leaf Scorch": {
+        "crop": "Strawberry",
+        "disease": "Leaf Scorch",
+        "healthy": false,
+        "severity": "moderate",
+        "cause": "The fungus Diplocarpon earlianum. It builds up on old leaves in wet beds.",
+        "agent": "The closest match is strawberry leaf scorch. Many small purple spots merge until the leaf looks burned.",
+        "symptoms": [
+          "Tiny purple spots that never grow a pale center",
+          "Spots merge into a scorched, dry patch",
+          "The plant loses vigor and fruits less"
+        ],
+        "precautions": [
+          "Renovate June-bearing beds after harvest: remove old leaves and let the crowns regrow.",
+          "Use straw mulch so fruit and leaves stay off wet soil.",
+          "Space plants and thin runners so the bed can dry.",
+          "Do not overhead-water late in the day."
+        ],
+        "treatment": [
+          "Clip and bin the scorched leaves. The crown will push new ones.",
+          "If the bed scorches every year, start the next planting with clean plants in a fresh spot."
+        ]
+      },
+      "Healthy Strawberry Plant": {
+        "crop": "Strawberry",
+        "disease": "Healthy",
+        "healthy": true,
+        "severity": "none",
+        "cause": "No disease pattern was found on this leaf.",
+        "agent": "This strawberry leaf looks healthy. I do not see a clear spot, mold, rust, or virus pattern.",
+        "symptoms": [
+          "Even green color",
+          "No spreading spots, powder, or wilt in this photo"
+        ],
+        "precautions": [
+          "Renew old leaves after harvest and keep mulch under the fruit.",
+          "Water the soil, not the leaves, and water in the morning so plants dry by evening.",
+          "Leave enough space between plants for air to move.",
+          "Look over the lower leaves twice a week. Most diseases start there."
+        ],
+        "treatment": [
+          "No spray is needed. Keep the current care routine and remove any leaf that starts to spot."
+        ]
+      },
+      "Tomato with Bacterial Spot": {
+        "crop": "Tomato",
+        "disease": "Bacterial Spot",
+        "healthy": false,
+        "severity": "high",
+        "cause": "Xanthomonas bacteria, spread by splashing water, tools, and sometimes the seed.",
+        "agent": "The closest match is bacterial spot on tomato. Spots are small and greasy at first, then dark, and the fruit gets raised scabs.",
+        "symptoms": [
+          "Small water-soaked leaf spots with a yellow edge",
+          "Leaves tatter and drop",
+          "Raised scabby spots on green and ripe fruit"
+        ],
+        "precautions": [
+          "Stop overhead watering. Use drip or a watering can at the soil.",
+          "Do not prune or tie plants while they are wet.",
+          "Mulch to block soil splash.",
+          "Rotate out of tomatoes and peppers for two years, and do not save seed from spotted fruit."
+        ],
+        "treatment": [
+          "Remove the worst plants if only a few are sick, and bin them.",
+          "Copper can slow new infections on plants that still have clean growth. It does not erase spots you can already see. Follow the label.",
+          "Fruit with a few scabs is safe to eat if you cut the spots out. The damage is on the skin."
+        ]
+      },
+      "Tomato with Early Blight": {
+        "crop": "Tomato",
+        "disease": "Early Blight",
+        "healthy": false,
+        "severity": "moderate",
+        "cause": "The fungus Alternaria solani. It starts on older lower leaves, especially on plants stressed by drought or poor soil.",
+        "agent": "The closest match is early blight on tomato. Brown target spots with rings begin on the bottom leaves and march upward.",
+        "symptoms": [
+          "Brown spots with concentric rings",
+          "Yellow tissue around each spot",
+          "Lower leaves die first, sometimes with a dark lesion on the stem"
+        ],
+        "precautions": [
+          "Stake or cage plants and remove the leaves that touch the soil.",
+          "Mulch deeply.",
+          "Water at the base, on a steady schedule.",
+          "Rotate. Do not follow tomatoes or potatoes with tomatoes."
+        ],
+        "treatment": [
+          "Strip the spotted lower leaves on a dry morning and bin them.",
+          "A fungicide labeled for early blight protects new growth if you start while the upper half of the plant is still clean.",
+          "The plant can still ripen fruit if you keep the top leaves healthy."
+        ]
+      },
+      "Tomato with Late Blight": {
+        "crop": "Tomato",
+        "disease": "Late Blight",
+        "healthy": false,
+        "severity": "urgent",
+        "cause": "The water mold Phytophthora infestans, the same organism that causes late blight of potato. Cool, wet weather drives it.",
+        "agent": "The closest match is late blight on tomato. Treat this as urgent. Greasy gray-green blotches spread fast, and a white mold shows under the leaf in humid air.",
+        "symptoms": [
+          "Large greasy blotches on leaves",
+          "Dark lesions on stems",
+          "White mold on the leaf underside in the morning",
+          "Firm brown rot on fruit"
+        ],
+        "precautions": [
+          "Pull infected plants today. Bag them and trash them. Do not compost.",
+          "Do not water overhead, and do not leave infected fruit in the garden.",
+          "Check potatoes nearby. Late blight moves between the two crops.",
+          "Next season, give tomatoes more space and a full day of sun."
+        ],
+        "treatment": [
+          "Once a plant is collapsing, spraying it will not save it. Removing it protects the rest of the garden.",
+          "Protect still-healthy plants only with a product labeled for late blight, and only if wet weather is continuing. Ask a local extension office what they recommend this season.",
+          "Green fruit already picked from a sick plant may still rot. Use it soon or discard it if brown patches appear."
+        ]
+      },
+      "Tomato with Leaf Mold": {
+        "crop": "Tomato",
+        "disease": "Leaf Mold",
+        "healthy": false,
+        "severity": "moderate",
+        "cause": "The fungus Passalora fulva. It is a greenhouse and high-tunnel problem when humidity stays above about 85 percent.",
+        "agent": "The closest match is tomato leaf mold. Yellow patches show on top of the leaf, and an olive-brown velvet grows underneath.",
+        "symptoms": [
+          "Pale yellow patches on the upper surface",
+          "Olive or brown velvet mold on the underside",
+          "Older leaves drop, fruit is usually spared"
+        ],
+        "precautions": [
+          "Ventilate the tunnel or greenhouse. This disease is about humidity.",
+          "Space and prune so air reaches the lower leaves.",
+          "Water early, at the soil, and keep leaves dry overnight.",
+          "Choose leaf-mold resistant varieties for protected growing."
+        ],
+        "treatment": [
+          "Remove moldy leaves and take them out of the house.",
+          "If nights stay humid, a labeled fungicide can protect clean leaves. Airflow still does more than the spray."
+        ]
+      },
+      "Tomato with Septoria Leaf Spot": {
+        "crop": "Tomato",
+        "disease": "Septoria Leaf Spot",
+        "healthy": false,
+        "severity": "moderate",
+        "cause": "The fungus Septoria lycopersici. It splashes from old debris onto lower leaves.",
+        "agent": "The closest match is Septoria leaf spot. You will see many small round spots with dark edges and tan centers, crowded on the lower leaves.",
+        "symptoms": [
+          "Lots of small round spots",
+          "Dark border and a pale center, sometimes with tiny black dots",
+          "Leaves yellow and drop from the bottom up"
+        ],
+        "precautions": [
+          "Mulch and water at the base.",
+          "Remove lower leaves once the first fruit sets.",
+          "Clear tomato debris at the end of the year.",
+          "Rotate the bed."
+        ],
+        "treatment": [
+          "Strip infected lower leaves on a dry day and bin them.",
+          "Protect the upper canopy with a labeled fungicide if spots are multiplying after rain.",
+          "Plants usually keep ripening if you save the youngest leaves."
+        ]
+      },
+      "Tomato with Spider Mites or Two-spotted Spider Mite": {
+        "crop": "Tomato",
+        "disease": "Spider Mites",
+        "healthy": false,
+        "severity": "high",
+        "cause": "Two-spotted spider mites, a pest rather than a fungus. They thrive in hot, dry, dusty conditions.",
+        "agent": "The closest match is spider mite damage. Leaves look stippled and dusty, and fine webbing appears under the leaf and at the tips.",
+        "symptoms": [
+          "Fine pale stippling on the upper leaf",
+          "Leaves bronze and dry",
+          "Tiny moving dots and silk on the underside"
+        ],
+        "precautions": [
+          "Do not let tomato plants go dusty and drought-stressed. Mites explode in that weather.",
+          "Inspect the underside of a few leaves every week in hot spells.",
+          "Avoid broad insecticides that kill the mites' natural enemies."
+        ],
+        "treatment": [
+          "Spray the undersides hard with water, and repeat every few days to break the life cycle.",
+          "Insecticidal soap or horticultural oil, coated on the undersides, is the usual next step. Follow the label and do not spray oil in extreme heat.",
+          "A fungicide will not help. This is not a leaf fungus."
+        ]
+      },
+      "Tomato with Target Spot": {
+        "crop": "Tomato",
+        "disease": "Target Spot",
+        "healthy": false,
+        "severity": "moderate",
+        "cause": "The fungus Corynespora cassiicola. It likes warm, wet foliage.",
+        "agent": "The closest match is target spot. Lesions are brown with rings, and they can mark both leaves and fruit.",
+        "symptoms": [
+          "Brown spots with concentric rings on leaves",
+          "Spots may coalesce and defoliate the plant",
+          "Sunken spots on fruit in heavy infections"
+        ],
+        "precautions": [
+          "Stake plants and keep leaves off the soil.",
+          "Ventilate tunnels and avoid long leaf wetness.",
+          "Remove crop residue. The fungus survives on it."
+        ],
+        "treatment": [
+          "Remove the worst leaves and bin them.",
+          "If the planting has a history of target spot, protect new growth with a labeled fungicide after rainy spells."
+        ]
+      },
+      "Tomato Yellow Leaf Curl Virus": {
+        "crop": "Tomato",
+        "disease": "Yellow Leaf Curl Virus",
+        "healthy": false,
+        "severity": "urgent",
+        "cause": "Tomato yellow leaf curl virus, spread by silverleaf whiteflies. It is not spread by touch.",
+        "agent": "The closest match is tomato yellow leaf curl virus. Leaves curl upward, the edges yellow, and the plant stays small and sets little fruit.",
+        "symptoms": [
+          "Leaves cup upward",
+          "Yellow margins and smaller leaflets",
+          "The plant is stunted and flowers drop"
+        ],
+        "precautions": [
+          "Use virus-resistant varieties (often marked TYLCV) in whitefly season.",
+          "Reflective silver mulch makes it harder for whiteflies to settle.",
+          "Do not bring in transplants that already have whiteflies.",
+          "Keep a few yellow sticky cards so you notice whiteflies early."
+        ],
+        "treatment": [
+          "Remove infected plants. They will not recover, and whiteflies can carry the virus to healthy plants.",
+          "Control whiteflies on the remaining crop with soap or oil on the leaf undersides, or with a labeled product. Spraying the virus itself does nothing.",
+          "A fine insect net over young plants, until flowering, is the strongest physical protection."
+        ]
+      },
+      "Tomato Mosaic Virus": {
+        "crop": "Tomato",
+        "disease": "Mosaic Virus",
+        "healthy": false,
+        "severity": "high",
+        "cause": "Tomato mosaic virus. It spreads on hands, tools, and tobacco. Smokers can carry a related virus on their fingers.",
+        "agent": "The closest match is tomato mosaic virus. Leaves look mottled light and dark green, and the blades can be narrow or distorted.",
+        "symptoms": [
+          "Light and dark green mosaic on the leaves",
+          "Narrow, fern-like, or puckered leaves",
+          "Fruit may show brown blotches inside"
+        ],
+        "precautions": [
+          "Wash hands and tools before you handle tomatoes, especially if anyone smokes tobacco.",
+          "Do not take cuttings from a mottled plant.",
+          "Choose varieties with mosaic resistance."
+        ],
+        "treatment": [
+          "Pull the infected plant out and bin it. There is no spray that clears a virus.",
+          "Wipe knives and pruners with soap or a 10 percent bleach solution before the next plant, then rinse metal so it does not corrode.",
+          "Do not compost the plant."
+        ]
+      },
+      "Healthy Tomato Plant": {
+        "crop": "Tomato",
+        "disease": "Healthy",
+        "healthy": true,
+        "severity": "none",
+        "cause": "No disease pattern was found on this leaf.",
+        "agent": "This tomato leaf looks healthy. I do not see a clear spot, mold, rust, or virus pattern.",
+        "symptoms": [
+          "Even green color",
+          "No spreading spots, powder, or wilt in this photo"
+        ],
+        "precautions": [
+          "Stake the plant, mulch the soil, and remove leaves that touch the ground.",
+          "Water the soil, not the leaves, and water in the morning so plants dry by evening.",
+          "Leave enough space between plants for air to move.",
+          "Look over the lower leaves twice a week. Most diseases start there."
+        ],
+        "treatment": [
+          "No spray is needed. Keep the current care routine and remove any leaf that starts to spot."
+        ]
+      }
+    },
+    "hi": {
+      "Apple Scab": {
+        "crop": "सेब",
+        "disease": "सेब का स्कैब (चित्ती रोग)",
+        "healthy": false,
+        "severity": "moderate",
+        "cause": "वेंटूरिया इनएक्वालिस (Venturia inaequalis) नामक फफूंद, जो ठंडे और नमी वाले वसंत मौसम में फैलती है।",
+        "agent": "सबसे करीबी मिलान सेब का स्कैब है। इससे पत्तियों पर जैतूनी रंग के धब्बे और फलों पर खुरदरे धब्बे बनते हैं।",
+        "symptoms": [
+          "पत्तियों पर जैतूनी-हरे या भूरे धब्बे",
+          "पत्तियों का पीला पड़कर समय से पहले झड़ना",
+          "फलों के छिलके पर खुरदरे दाग"
+        ],
+        "precautions": [
+          "पेड़ के नीचे गिरी हुई पत्तियों को इकट्ठा करके हटा दें ताकि फफूंद सर्दियों में जीवित न रह सके।",
+          "हवा और धूप के लिए छंटाई करें ताकि बारिश के बाद पत्तियां जल्दी सूखें।",
+          "नए पेड़ लगाते समय स्कैब-प्रतिरोधी किस्में चुनें।",
+          "सिंचाई करते समय पत्तियों को गीला न करें।"
+        ],
+        "treatment": [
+          "मौसम के दौरान अधिक प्रभावित पत्तियों को तोड़कर कूड़े में डालें; इन्हें खाद में न डालें।",
+          "यदि हर वसंत में स्कैब लौटता है, तो नए अंकुर से शुरुआती फल लगने तक सुरक्षा दी जाती है। अपने क्षेत्र के कृषि केंद्र से मान्य दवा की पुष्टि करें और लेबल के अनुसार उपयोग करें।",
+          "साफ-सफाई रखने से अगले मौसम में रोग का प्रकोप काफी कम हो जाता है।"
+        ]
+      },
+      "Apple with Black Rot": {
+        "crop": "सेब",
+        "disease": "काला सड़न रोग (ब्लैक रॉट)",
+        "healthy": false,
+        "severity": "high",
+        "cause": "बोट्रियोस्फीरिया ऑब्टूसा (Botryosphaeria obtusa) नामक फफूंद, जो पत्तियों पर धब्बे और टहनियों पर घाव भी बनाती है।",
+        "agent": "सबसे करीबी मिलान सेब का ब्लैक रॉट है। यह अक्सर बैंगनी किनारे वाले पत्ती के धब्बे से शुरू होता है और फल को सड़ा सकता है।",
+        "symptoms": [
+          "बैंगनी किनारे और हल्के भूरे केंद्र वाले गोल धब्बे",
+          "फलों में भूरा सड़न, अक्सर निचले सिरे से",
+          "टहनियों पर धंसे हुए घाव (कैंकर)"
+        ],
+        "precautions": [
+          "पेड़ और जमीन पर सूखे व सड़े हुए फलों को हटा दें, क्योंकि इनमें फफूंद बची रहती है।",
+          "सूखे मौसम में सूखी टहनियों और संक्रमित डालियों की छंटाई करें।",
+          "पेड़ के तने और छाल को चोट लगने से बचाएं और छत्र को खुला रखें।"
+        ],
+        "treatment": [
+          "संक्रमित फलों और कटी हुई टहनियों को बाग से बाहर नष्ट करें।",
+          "सुप्तावस्था की सफाई और फूल आने के समय सुरक्षात्मक उपचार की सलाह दी जाती है। स्थानीय कृषि सलाहकार से सही उत्पाद की पुष्टि करें।",
+          "आस-पास के पेड़ों पर भी नजर रखें क्योंकि यह रोग पुराने संक्रमण से फैलता है।"
+        ]
+      },
+      "Cedar Apple Rust": {
+        "crop": "सेब",
+        "disease": "सीडर सेब रतुआ (रस्ट)",
+        "healthy": false,
+        "severity": "moderate",
+        "cause": "जिम्नोस्पोरैंगियम जुनिपेरी-वर्जिनियानी फफूंद, जिसे अपना जीवन चक्र पूरा करने के लिए सेब और जुनिपर/सीडर दोनों पेड़ों की आवश्यकता होती है।",
+        "agent": "सबसे करीबी मिलान सीडर सेब रस्ट है। ऊपरी पत्ती पर चमकीले पीले-नारंगी धब्बे इसके सामान्य लक्षण हैं।",
+        "symptoms": [
+          "पत्ती की ऊपरी सतह पर पीले-नारंगी धब्बे",
+          "बाद में पत्ती के नीचे छोटे नली जैसे उभार",
+          "गंभीर स्थिति में फलों पर भी धब्बे"
+        ],
+        "precautions": [
+          "संभव हो तो सेब के बाग से कुछ सौ मीटर के भीतर मौजूद जंगली जुनिपर या सीडर झाड़ियों को हटा दें।",
+          "रस्ट-प्रतिरोधी सेब की किस्में लगाएं।",
+          "गिरी हुई धब्बेदार पत्तियों को साफ करें।"
+        ],
+        "treatment": [
+          "घरेलू पेड़ों में रस्ट ज्यादातर पत्तियों की सुंदरता को नुकसान पहुंचाता है। प्रतिरोधी किस्में सबसे स्थायी समाधान हैं।",
+          "व्यावसायिक बागों में कली खिलने से शुरुआती गर्मियों तक छिड़काव किया जाता है। फफूंदनाशी खरीदने से पहले स्थानीय सलाह लें।"
+        ]
+      },
+      "Healthy Apple": {
+        "crop": "सेब",
+        "disease": "स्वस्थ",
+        "healthy": true,
+        "severity": "none",
+        "cause": "इस पत्ती पर किसी रोग का लक्षण नहीं मिला।",
+        "agent": "सेब की यह पत्ती स्वस्थ दिख रही है। इस फोटो में कोई धब्बा, फफूंदी, रतुआ या वायरस का संकेत नहीं है।",
+        "symptoms": [
+          "समान हरा रंग",
+          "इस फोटो में फैलते हुए धब्बे, सफेद पाउडर या मुरझाने के लक्षण नहीं हैं"
+        ],
+        "precautions": [
+          "सर्दियों में घनी टहनियों की छंटाई करें ताकि वसंत में हवा का बहाव बना रहे और पत्तियां सूखी रहें।",
+          "पौधे की जड़ों के पास मिट्टी में पानी दें, पत्तियों पर नहीं, और सुबह के समय सिंचाई करें ताकि शाम तक पौधे सूख जाएं।",
+          "हवा के बहाव के लिए पौधों के बीच पर्याप्त दूरी रखें।",
+          "सप्ताह में दो बार निचली पत्तियों की जांच करें। अधिकतर रोग वहीं से शुरू होते हैं।"
+        ],
+        "treatment": [
+          "किसी छिड़काव की आवश्यकता नहीं है। वर्तमान देखभाल जारी रखें और किसी पत्ती पर धब्बा दिखते ही उसे हटा दें।"
+        ]
+      },
+      "Healthy Blueberry Plant": {
+        "crop": "ब्लूबेरी",
+        "disease": "स्वस्थ",
+        "healthy": true,
+        "severity": "none",
+        "cause": "इस पत्ती पर किसी रोग का लक्षण नहीं मिला।",
+        "agent": "ब्लूबेरी की यह पत्ती स्वस्थ दिख रही है। इस फोटो में कोई धब्बा, फफूंदी, रतुआ या वायरस का संकेत नहीं है।",
+        "symptoms": [
+          "समान हरा रंग",
+          "इस फोटो में फैलते हुए धब्बे, सफेद पाउडर या मुरझाने के लक्षण नहीं हैं"
+        ],
+        "precautions": [
+          "मिट्टी को हल्का अम्लीय और मल्च से ढका रखें, तथा हर सर्दी में सबसे पुरानी टहनियों की छंटाई करें।",
+          "पौधे की जड़ों के पास मिट्टी में पानी दें, पत्तियों पर नहीं, और सुबह के समय सिंचाई करें ताकि शाम तक पौधे सूख जाएं।",
+          "हवा के बहाव के लिए पौधों के बीच पर्याप्त दूरी रखें।",
+          "सप्ताह में दो बार निचली पत्तियों की जांच करें। अधिकतर रोग वहीं से शुरू होते हैं।"
+        ],
+        "treatment": [
+          "किसी छिड़काव की आवश्यकता नहीं है। वर्तमान देखभाल जारी रखें और किसी पत्ती पर धब्बा दिखते ही उसे हटा दें।"
+        ]
+      },
+      "Cherry with Powdery Mildew": {
+        "crop": "चेरी",
+        "disease": "चूर्णिल आसिता (पाउडरी मिल्ड्यू)",
+        "healthy": false,
+        "severity": "moderate",
+        "cause": "पाउडरी मिल्ड्यू फफूंद (पोडोस्फीरा), जो गर्म दिन, ठंडी रात और छायादार जगह में तेजी से बढ़ती है।",
+        "agent": "सबसे करीबी मिलान चेरी का पाउडरी मिल्ड्यू है। पत्तियों पर सफेद पाउडर जैसा दिखता है और वे मुड़कर सूखने लगती हैं।",
+        "symptoms": [
+          "नई पत्तियों पर सफेद पाउडर जैसी परत",
+          "पत्तियों का मुड़ना या पीला पड़ना",
+          "फलों पर हल्के खुरदरे निशान"
+        ],
+        "precautions": [
+          "पेड़ को पूरी धूप और खुली हवा मिलने दें।",
+          "चेरी के पौधों को दीवार या बाड़ के बहुत पास न लगाएं।",
+          "अधिक सफेद परत वाली नई टहनियों को शुरुआत में ही हटा दें।"
+        ],
+        "treatment": [
+          "चेरी के लिए अनुमोदित सल्फर या पोटेशियम बाइकार्बोनेट का उपयोग किया जा सकता है। तेज धूप/गर्मी में सल्फर न छिड़कें और इसे तेल के साथ कभी न मिलाएं।",
+          "ऊपर से पानी देना बंद करें; सूखी पत्तियों पर फफूंदी कम लगती है।"
+        ]
+      },
+      "Healthy Cherry Plant": {
+        "crop": "चेरी",
+        "disease": "स्वस्थ",
+        "healthy": true,
+        "severity": "none",
+        "cause": "इस पत्ती पर किसी रोग का लक्षण नहीं मिला।",
+        "agent": "चेरी की यह पत्ती स्वस्थ दिख रही है। इस फोटो में कोई धब्बा, फफूंदी, रतुआ या वायरस का संकेत नहीं है।",
+        "symptoms": [
+          "समान हरा रंग",
+          "इस फोटो में फैलते हुए धब्बे, सफेद पाउडर या मुरझाने के लक्षण नहीं हैं"
+        ],
+        "precautions": [
+          "सूखे मौसम में छंटाई करें और पेड़ के बीच का हिस्सा खुला रखें।",
+          "पौधे की जड़ों के पास मिट्टी में पानी दें, पत्तियों पर नहीं, और सुबह के समय सिंचाई करें ताकि शाम तक पौधे सूख जाएं।",
+          "हवा के बहाव के लिए पौधों के बीच पर्याप्त दूरी रखें।",
+          "सप्ताह में दो बार निचली पत्तियों की जांच करें। अधिकतर रोग वहीं से शुरू होते हैं।"
+        ],
+        "treatment": [
+          "किसी छिड़काव की आवश्यकता नहीं है। वर्तमान देखभाल जारी रखें और किसी पत्ती पर धब्बा दिखते ही उसे हटा दें।"
+        ]
+      },
+      "Corn (Maize) with Cercospora and Gray Leaf Spot": {
+        "crop": "मक्का",
+        "disease": "ग्रे लीफ स्पॉट (भूरा पत्ती धब्बा)",
+        "healthy": false,
+        "severity": "moderate",
+        "cause": "सर्कोस्पोरा ज़ी-मेडिस (Cercospora zeae-maydis) फफूंद, जो मक्के के अवशेषों में जीवित रहती है और अधिक नमी में फैलती है।",
+        "agent": "सबसे करीबी मिलान मक्के का ग्रे लीफ स्पॉट है। इसमें पत्तियों की नसों के बीच लंबे, आयताकार भूरे-स्लेटी धब्बे बनते हैं।",
+        "symptoms": [
+          "संकरे, आयताकार भूरे या स्लेटी धब्बे",
+          "धब्बे पत्ती की नसों के बीच सीमित रहते हैं",
+          "निचली पत्तियां सबसे पहले सूखती हैं"
+        ],
+        "precautions": [
+          "जहां संभव हो, कम से कम एक साल के लिए फसल चक्र अपनाएं।",
+          "नई बुवाई से पहले पिछले साल के फसल अवशेषों को नष्ट करें या मिट्टी में दबा दें।",
+          "ग्रे लीफ स्पॉट सहनशील संकर किस्मों का चयन करें।",
+          "बहुत घनी बुवाई से बचें क्योंकि इससे नमी बनी रहती है।"
+        ],
+        "treatment": [
+          "छोटे खेत या बगीचे में फसल चक्र और अवशेषों की सफाई छिड़काव से अधिक प्रभावी है।",
+          "यदि बाली आने के समय धब्बे तेजी से ऊपर बढ़ रहे हों, तो कृषि विशेषज्ञ की सलाह से ही छिड़काव करें।"
+        ]
+      },
+      "Corn (Maize) with Common Rust": {
+        "crop": "मक्का",
+        "disease": "सामान्य रतुआ (कॉमन रस्ट)",
+        "healthy": false,
+        "severity": "low",
+        "cause": "पक्सिनिया सोरघी (Puccinia sorghi) फफूंद। इसके बीजाणु हवा से उड़कर आते हैं और ठंडे, नम मौसम में पनपते हैं।",
+        "agent": "सबसे करीबी मिलान मक्के का कॉमन रस्ट है। पत्ती के दोनों ओर छोटे दालचीनी-भूरे उभार दिखते हैं जो उंगली से पोंछने पर लग जाते हैं।",
+        "symptoms": [
+          "पत्ती के दोनों ओर उभरे हुए भूरे दाने",
+          "छूने पर भूरा पाउडर उंगली पर लगना",
+          "दानों के बीच पत्ती हरी बनी रहना"
+        ],
+        "precautions": [
+          "हर साल रस्ट आने पर रस्ट-सहनशील संकर किस्म बोएं।",
+          "जब पत्तियां गीली हों तो खेत में काम न करें।",
+          "फसल को संतुलित पोषण दें; कमजोर पौधों में नुकसान अधिक होता है।"
+        ],
+        "treatment": [
+          "कॉमन रस्ट अक्सर देर से आता है और मजबूत फसल को कम नुकसान पहुंचाता है। नई पत्तियों की निगरानी करें।",
+          "घरेलू खेती में छिड़काव की शायद ही जरूरत पड़ती है; बड़े खेत में केवल विशेषज्ञ की सलाह पर छिड़काव करें।"
+        ]
+      },
+      "Corn (Maize) with Northern Leaf Blight": {
+        "crop": "मक्का",
+        "disease": "उत्तरी पत्ती झुलसा (नॉर्दर्न लीफ ब्लाइट)",
+        "healthy": false,
+        "severity": "high",
+        "cause": "एक्ससेरोहिलम टर्सिकम (Exserohilum turcicum) फफूंद। गर्म और नम मौसम में सिगार के आकार के लंबे धब्बे बनते हैं।",
+        "agent": "सबसे करीबी मिलान नॉर्दर्न लीफ ब्लाइट है। निचली पत्तियों से शुरू होकर लंबे, स्लेटी-हरे सिगार जैसे धब्बे बनते हैं।",
+        "symptoms": [
+          "लंबे अंडाकार स्लेटी-हरे या हल्के भूरे धब्बे",
+          "पहले निचली पत्तियों का झुलसना",
+          "गंभीर अवस्था में पूरा पौधा झुलसा हुआ दिखना"
+        ],
+        "precautions": [
+          "फसल चक्र अपनाएं और संक्रमित फसल अवशेषों को नष्ट करें।",
+          "अगले मौसम में रोग-प्रतिरोधी संकर किस्म लगाएं।",
+          "रात भर पत्तियों को गीला रखने वाली सिंचाई से बचें।"
+        ],
+        "treatment": [
+          "फसल के अंत में गंभीर रूप से झुलसे पौधों को हटाकर नष्ट करें।",
+          "बाली वाली पत्ती तक रोग पहुंचने पर स्थानीय कृषि सलाहकार की राय से उपयुक्त फफूंदनाशी का उपयोग किया जा सकता है।"
+        ]
+      },
+      "Healthy Corn (Maize) Plant": {
+        "crop": "मक्का",
+        "disease": "स्वस्थ",
+        "healthy": true,
+        "severity": "none",
+        "cause": "इस पत्ती पर किसी रोग का लक्षण नहीं मिला।",
+        "agent": "मक्का की यह पत्ती स्वस्थ दिख रही है। इस फोटो में कोई धब्बा, फफूंदी, रतुआ या वायरस का संकेत नहीं है।",
+        "symptoms": [
+          "समान हरा रंग",
+          "इस फोटो में फैलते हुए धब्बे, सफेद पाउडर या मुरझाने के लक्षण नहीं हैं"
+        ],
+        "precautions": [
+          "फलियों या अन्य फसलों के साथ फसल चक्र अपनाएं ताकि पत्ती के रोग अवशेषों में न पनपें।",
+          "पौधे की जड़ों के पास मिट्टी में पानी दें, पत्तियों पर नहीं, और सुबह के समय सिंचाई करें ताकि शाम तक पौधे सूख जाएं।",
+          "हवा के बहाव के लिए पौधों के बीच पर्याप्त दूरी रखें।",
+          "सप्ताह में दो बार निचली पत्तियों की जांच करें। अधिकतर रोग वहीं से शुरू होते हैं।"
+        ],
+        "treatment": [
+          "किसी छिड़काव की आवश्यकता नहीं है। वर्तमान देखभाल जारी रखें और किसी पत्ती पर धब्बा दिखते ही उसे हटा दें।"
+        ]
+      },
+      "Grape with Black Rot": {
+        "crop": "अंगूर",
+        "disease": "काला सड़न रोग (ब्लैक रॉट)",
+        "healthy": false,
+        "severity": "high",
+        "cause": "फाइलोस्टिक्टा एम्पेलिसिडा फफूंद, जो गर्म और गीले मौसम में कली फूटने से शुरुआती फल बनने तक संक्रमण फैलाती है।",
+        "agent": "सबसे करीबी मिलान अंगूर का ब्लैक रॉट है। पत्तियों पर गहरे घेरे वाले भूरे धब्बे बनते हैं और अंगूर सिकुड़कर काले सूखे दानों में बदल जाते हैं।",
+        "symptoms": [
+          "गहरे किनारे और छोटे काले बिंदुओं वाले भूरे पत्ती धब्बे",
+          "अंगूर पर भूरा सड़न जो काले सूखे ममी फल में बदलता है",
+          "अधिक प्रकोप में टहनियों में दरारें"
+        ],
+        "precautions": [
+          "बेल और जमीन से सूखे काले फलों को हटा दें, क्योंकि वे अगले वसंत में फिर से बीजाणु छोड़ते हैं।",
+          "गुच्छों के आसपास की छंटाई करें ताकि बारिश के बाद हवा से जल्दी सूखें।",
+          "फलों के क्षेत्र में खरपतवार न बढ़ने दें।"
+        ],
+        "treatment": [
+          "स्वच्छता और खुली छंटाई से अधिकतर संक्रमण रुक जाते हैं।",
+          "यदि पहले भी फसल खराब हुई है, तो फूल आने से पहले से लेकर फल का रंग बदलने तक अंगूर के लिए मान्य फफूंदनाशी का उपयोग लेबल के अनुसार करें।"
+        ]
+      },
+      "Grape with Esca (Black Measles)": {
+        "crop": "अंगूर",
+        "disease": "एस्का (ब्लैक मीज़ल्स)",
+        "healthy": false,
+        "severity": "high",
+        "cause": "लकड़ी में लगने वाली विभिन्न फफूंदों का समूह। बीजाणु छंटाई के घावों से बेल में प्रवेश करते हैं।",
+        "agent": "सबसे करीबी मिलान एस्का (ब्लैक मीज़ल्स) है। पत्तियों पर पीले और लाल रंग की बाघ जैसी धारियां दिखती हैं और फलों पर दाग पड़ते हैं।",
+        "symptoms": [
+          "नसों के बीच पीले या लाल रंग की धारियां",
+          "अंगूर के दानों पर गहरे चकत्ते",
+          "तेज गर्मी में बेल का अचानक मुरझा जाना"
+        ],
+        "precautions": [
+          "देर सर्दियों में सूखे मौसम के दौरान छंटाई करें; बारिश से ठीक पहले बड़े कट न लगाएं।",
+          "लक्षण दिखने वाली बेलों को चिह्नित करें और उनसे कलम न लें।",
+          "संक्रमित बेल से स्वस्थ बेल पर काम करने से पहले औजारों को कीटाणुरहित करें।"
+        ],
+        "treatment": [
+          "पहले से संक्रमित लकड़ी को ठीक करने वाला कोई छिड़काव नहीं है। सूखती हुई शाखा को स्वस्थ लकड़ी तक काटकर नई स्वस्थ टहनी से बेल तैयार करें।",
+          "सूखी हुई टहनियों को बाग से हटाकर जला दें।",
+          "तना उपचार करने से पहले अंगूर विशेषज्ञ की सलाह लें।"
+        ]
+      },
+      "Grape with Isariopsis Leaf Spot": {
+        "crop": "अंगूर",
+        "disease": "पत्ती झुलसा रोग (लीफ ब्लाइट)",
+        "healthy": false,
+        "severity": "moderate",
+        "cause": "स्यूडोसर्कोस्पोरा विटिस (Pseudocercospora vitis) फफूंद, जो गर्म और नम बेलों में अंगूर पत्ती झुलसा फैलाती है।",
+        "agent": "सबसे करीबी मिलान अंगूर का लीफ ब्लाइट है। अनियमित भूरे धब्बे बढ़ते हैं और पत्ती किनारों से सूखने लगती है।",
+        "symptoms": [
+          "पत्तियों पर अनियमित भूरे धब्बे",
+          "किनारों से अंदर की ओर पत्ती का सूखना",
+          "गंभीर मामलों में तुड़ाई से पहले पत्तियां झड़ जाना"
+        ],
+        "precautions": [
+          "बेल का छत्र खुला रखें ताकि बारिश के कुछ घंटों में पत्तियां सूख जाएं।",
+          "मौसम के अंत में गिरी हुई पत्तियां साफ करें।",
+          "शाम के समय ऊपर से सिंचाई करने से बचें।"
+        ],
+        "treatment": [
+          "ब्लैक रॉट को रोकने वाले छंटाई और सफाई के तरीके इस झुलसे को भी रोकते हैं।",
+          "लगातार प्रकोप वाले बागों में गर्मियों में अंगूर के लिए अनुमोदित फफूंदनाशी का उपयोग लेबल के अनुसार करें।"
+        ]
+      },
+      "Healthy Grape Plant": {
+        "crop": "अंगूर",
+        "disease": "स्वस्थ",
+        "healthy": true,
+        "severity": "none",
+        "cause": "इस पत्ती पर किसी रोग का लक्षण नहीं मिला।",
+        "agent": "अंगूर की यह पत्ती स्वस्थ दिख रही है। इस फोटो में कोई धब्बा, फफूंदी, रतुआ या वायरस का संकेत नहीं है।",
+        "symptoms": [
+          "समान हरा रंग",
+          "इस फोटो में फैलते हुए धब्बे, सफेद पाउडर या मुरझाने के लक्षण नहीं हैं"
+        ],
+        "precautions": [
+          "गुच्छों के आसपास की टहनियों और पत्तियों को व्यवस्थित रखें ताकि बारिश के बाद फल जल्दी सूखें।",
+          "पौधे की जड़ों के पास मिट्टी में पानी दें, पत्तियों पर नहीं, और सुबह के समय सिंचाई करें ताकि शाम तक पौधे सूख जाएं।",
+          "हवा के बहाव के लिए पौधों के बीच पर्याप्त दूरी रखें।",
+          "सप्ताह में दो बार निचली पत्तियों की जांच करें। अधिकतर रोग वहीं से शुरू होते हैं।"
+        ],
+        "treatment": [
+          "किसी छिड़काव की आवश्यकता नहीं है। वर्तमान देखभाल जारी रखें और किसी पत्ती पर धब्बा दिखते ही उसे हटा दें।"
+        ]
+      },
+      "Orange with Citrus Greening": {
+        "crop": "संतरा / नींबू प्रजाति",
+        "disease": "सिट्रस ग्रीनिंग (हुआंग्लॉन्गबिंग)",
+        "healthy": false,
+        "severity": "urgent",
+        "cause": "कैंडिडेटस लिबरीबैक्टर (Candidatus Liberibacter) जीवाणु, जो एशियन सिट्रस सिलिड कीट से फैलता है। इसका कोई इलाज नहीं है।",
+        "agent": "सबसे करीबी मिलान सिट्रस ग्रीनिंग (HLB) है। असमान पीली चित्तीदार पत्तियां और टेढ़े-मेढ़े कड़वे फल इसके प्रमुख लक्षण हैं।",
+        "symptoms": [
+          "पत्ती के बीच की नस के दोनों ओर असमान पीले धब्बे",
+          "टेढ़े-मेढ़े, कड़वे फल जो नीचे से हरे रह जाते हैं",
+          "कुछ मौसम में पेड़ का पतला होकर सूखना"
+        ],
+        "precautions": [
+          "अपने बाग से नींबू/संतरे की कलम, पौधे या टहनियां बाहर न ले जाएं।",
+          "नई पत्तियों पर सिलिड कीटों की जांच करें।",
+          "केवल प्रमाणित नर्सरी से ही पौधे खरीदें।"
+        ],
+        "treatment": [
+          "पेड़ से सिट्रस ग्रीनिंग को पूरी तरह खत्म करने वाला कोई घरेलू उपचार नहीं है।",
+          "अपने स्थानीय कृषि विभाग या उद्यान अधिकारी को इसकी सूचना दें, क्योंकि कई क्षेत्रों में संक्रमित पेड़ हटाने के नियम हैं।",
+          "आस-पास के स्वस्थ पेड़ों पर सिलिड कीट नियंत्रण से ही इस रोग के फैलाव को रोका जा सकता है।"
+        ]
+      },
+      "Peach with Bacterial Spot": {
+        "crop": "आड़ू",
+        "disease": "जीवाणु धब्बा रोग (बैक्टीरियल स्पॉट)",
+        "healthy": false,
+        "severity": "high",
+        "cause": "ज़ैंथोमोनास आर्बोरिकोला (Xanthomonas arboricola) जीवाणु, जो हवा और बारिश के छींटों से गर्म व गीले मौसम में फैलता है।",
+        "agent": "सबसे करीबी मिलान आड़ू का बैक्टीरियल स्पॉट है। पत्तियों पर कोणीय गहरे धब्बे बनते हैं, फिर छेद (शॉट-होल) हो जाते हैं और फलों पर दरारें पड़ती हैं।",
+        "symptoms": [
+          "पत्तियों पर छोटे कोणीय गहरे धब्बे",
+          "धब्बे के बीच का हिस्सा गिरकर पत्ती में छेद बनना",
+          "फलों पर धंसे हुए धब्बे और दरारें"
+        ],
+        "precautions": [
+          "रोग-प्रतिरोधी किस्में लगाएं; यह किसी भी छिड़काव से ज्यादा असरदार है।",
+          "पेड़ गीले होने पर छंटाई या काम न करें।",
+          "ऊपर से सिंचाई करने से बचें।",
+          "अधिक नाइट्रोजन खाद न दें; बहुत कोमल बढ़वार में रोग जल्दी लगता है।"
+        ],
+        "treatment": [
+          "सुप्तावस्था में कॉपर आधारित उपचार प्रचलित है, लेकिन देर से उपयोग करने पर आड़ू की पत्तियां जल सकती हैं। स्थानीय मार्गदर्शन का पालन करें।",
+          "सूखे मौसम में रोगग्रस्त टहनियों की छंटाई करें।",
+          "हल्के दाग वाले फल का प्रभावित हिस्सा काटकर उपयोग किया जा सकता है।"
+        ]
+      },
+      "Healthy Peach Plant": {
+        "crop": "आड़ू",
+        "disease": "स्वस्थ",
+        "healthy": true,
+        "severity": "none",
+        "cause": "इस पत्ती पर किसी रोग का लक्षण नहीं मिला।",
+        "agent": "आड़ू की यह पत्ती स्वस्थ दिख रही है। इस फोटो में कोई धब्बा, फफूंदी, रतुआ या वायरस का संकेत नहीं है।",
+        "symptoms": [
+          "समान हरा रंग",
+          "इस फोटो में फैलते हुए धब्बे, सफेद पाउडर या मुरझाने के लक्षण नहीं हैं"
+        ],
+        "precautions": [
+          "हर साल सूखे मौसम में छंटाई करें ताकि पेड़ का बीच खुला रहे और पत्तियां जल्दी सूखें।",
+          "पौधे की जड़ों के पास मिट्टी में पानी दें, पत्तियों पर नहीं, और सुबह के समय सिंचाई करें ताकि शाम तक पौधे सूख जाएं।",
+          "हवा के बहाव के लिए पौधों के बीच पर्याप्त दूरी रखें।",
+          "सप्ताह में दो बार निचली पत्तियों की जांच करें। अधिकतर रोग वहीं से शुरू होते हैं।"
+        ],
+        "treatment": [
+          "किसी छिड़काव की आवश्यकता नहीं है। वर्तमान देखभाल जारी रखें और किसी पत्ती पर धब्बा दिखते ही उसे हटा दें।"
+        ]
+      },
+      "Bell Pepper with Bacterial Spot": {
+        "crop": "शिमला मिर्च",
+        "disease": "जीवाणु धब्बा रोग (बैक्टीरियल स्पॉट)",
+        "healthy": false,
+        "severity": "high",
+        "cause": "ज़ैंथोमोनास (Xanthomonas) जीवाणु, जो अक्सर बीजों से आता है और बारिश के छींटों से एक पत्ती से दूसरी पर फैलता है।",
+        "agent": "सबसे करीबी मिलान शिमला मिर्च का बैक्टीरियल स्पॉट है। पत्तियों पर पानी भीगे धब्बे भूरे हो जाते हैं और फल पर उभरे दाग पड़ते हैं।",
+        "symptoms": [
+          "पीले घेरे के साथ भूरे होते पानी भीगे धब्बे",
+          "नीचे से शुरू होकर पत्तियों का झड़ना",
+          "फल पर उभरे खुरदरे दाग"
+        ],
+        "precautions": [
+          "साफ बीज या प्रमाणित पौधे लें; रोगग्रस्त फसल से बीज न बचाएं।",
+          "पौधे गीले होने पर उनमें काम न करें।",
+          "मल्चिंग करें ताकि बारिश से मिट्टी पत्तियों पर न उछले।",
+          "उस क्यारी में दो साल तक मिर्च और टमाटर न लगाएं।"
+        ],
+        "treatment": [
+          "सबसे अधिक संक्रमित पौधों को उखाड़कर नष्ट करें ताकि जीवाणु गीली कतार में न फैलें।",
+          "कॉपर छिड़काव नए संक्रमण को धीमा कर सकता है, लेकिन पहले से खराब पत्तियों को ठीक नहीं करता। लेबल के निर्देश मानें।",
+          "अगली बार प्रतिरोधी किस्में चुनें।"
+        ]
+      },
+      "Healthy Bell Pepper Plant": {
+        "crop": "शिमला मिर्च",
+        "disease": "स्वस्थ",
+        "healthy": true,
+        "severity": "none",
+        "cause": "इस पत्ती पर किसी रोग का लक्षण नहीं मिला।",
+        "agent": "शिमला मिर्च की यह पत्ती स्वस्थ दिख रही है। इस फोटो में कोई धब्बा, फफूंदी, रतुआ या वायरस का संकेत नहीं है।",
+        "symptoms": [
+          "समान हरा रंग",
+          "इस फोटो में फैलते हुए धब्बे, सफेद पाउडर या मुरझाने के लक्षण नहीं हैं"
+        ],
+        "precautions": [
+          "पौधों को सहारा दें और मिट्टी पर मल्च बिछाएं ताकि मिट्टी के छींटे पत्तियों पर न पड़ें।",
+          "पौधे की जड़ों के पास मिट्टी में पानी दें, पत्तियों पर नहीं, और सुबह के समय सिंचाई करें ताकि शाम तक पौधे सूख जाएं।",
+          "हवा के बहाव के लिए पौधों के बीच पर्याप्त दूरी रखें।",
+          "सप्ताह में दो बार निचली पत्तियों की जांच करें। अधिकतर रोग वहीं से शुरू होते हैं।"
+        ],
+        "treatment": [
+          "किसी छिड़काव की आवश्यकता नहीं है। वर्तमान देखभाल जारी रखें और किसी पत्ती पर धब्बा दिखते ही उसे हटा दें।"
+        ]
+      },
+      "Potato with Early Blight": {
+        "crop": "आलू",
+        "disease": "अगेती झुलसा (अर्ली ब्लाइट)",
+        "healthy": false,
+        "severity": "moderate",
+        "cause": "ऑल्टरनेरिया सोलानी (Alternaria solani) फफूंद। यह पुरानी या तनावग्रस्त पत्तियों तथा गर्म-नम मौसम में बढ़ती है।",
+        "agent": "सबसे करीबी मिलान आलू का अर्ली ब्लाइट है। पुरानी निचली पत्तियों पर छल्लों (रिंग) जैसे भूरे धब्बे दिखाई देते हैं।",
+        "symptoms": [
+          "संकेंद्रित छल्लों वाले भूरे धब्बे",
+          "प्रत्येक धब्बे के चारों ओर पीला घेरा",
+          "निचली पुरानी पत्तियों का पहले सूखना"
+        ],
+        "precautions": [
+          "आलू और टमाटर का फसल चक्र अपनाएं; एक ही जगह लगातार दो साल न लगाएं।",
+          "मल्चिंग करें ताकि मिट्टी से बीजाणु पत्तियों पर न उछलें।",
+          "पौधों को नियमित पानी और संतुलित पोषण दें।",
+          "स्वतः उग आए पुराने आलू के पौधे हटा दें।"
+        ],
+        "treatment": [
+          "सबसे अधिक प्रभावित निचली पत्तियों को काटकर नष्ट करें।",
+          "यदि धब्बे ऊपर की नई पत्तियों की ओर बढ़ रहे हों, तो अर्ली ब्लाइट के लिए मान्य फफूंदनाशी स्वच्छ पत्तियों की रक्षा कर सकता है।",
+          "खुदाई सावधानी से करें और कटे हुए कंद भंडारण में न रखें।"
+        ]
+      },
+      "Potato with Late Blight": {
+        "crop": "आलू",
+        "disease": "पछेती झुलसा (लेट ब्लाइट)",
+        "healthy": false,
+        "severity": "urgent",
+        "cause": "फाइटोफ्थोरा इन्फेस्टन्स (Phytophthora infestans) जल-फफूंद। ठंडे और गीले मौसम में यह कुछ ही दिनों में पूरी फसल नष्ट कर सकती है।",
+        "agent": "सबसे करीबी मिलान आलू का लेट ब्लाइट है। यह अत्यंत गंभीर है। पत्तियों पर पानी भीगे बड़े धब्बे और सुबह निचली सतह पर सफेद फफूंदी दिखती है।",
+        "symptoms": [
+          "पत्तियों और तनों पर बड़े पानी भीगे धब्बे",
+          "सुबह पत्ती के नीचे सफेद रुई जैसी परत",
+          "पौधे का गलकर गिरना और कंद के अंदर भूरा सड़न"
+        ],
+        "precautions": [
+          "संक्रमित पौधों को तुरंत नष्ट करें; इन्हें खाद के ढेर में या खेत में न छोड़ें।",
+          "ऊपर से सिंचाई बंद करें और पत्तियों को सूखा रखें।",
+          "हमेशा प्रमाणित बीज आलू बोएं; संक्रमित फसल के कंद न लगाएं।",
+          "आलू को टमाटर से दूर रखें क्योंकि दोनों में एक ही रोग फैलता है।"
+        ],
+        "treatment": [
+          "संक्रमित पत्तियों व तनों को थैले में भरकर उसी दिन बाहर फेंकें; बीजाणु हवा और बारिश से तेजी से फैलते हैं।",
+          "आस-पास आलू या टमाटर उगाने वाले किसानों को भी सतर्क करें।",
+          "सुरक्षात्मक फफूंदनाशी केवल अभी तक स्वस्थ पौधों को बचाने में मदद करता है। स्थानीय कृषि अधिकारी से सलाह लें।",
+          "ऊपरी पौधे सूखने के कुछ सप्ताह बाद खुदाई करें और भूरे सड़न वाले आलू अलग कर दें।"
+        ]
+      },
+      "Healthy Potato Plant": {
+        "crop": "आलू",
+        "disease": "स्वस्थ",
+        "healthy": true,
+        "severity": "none",
+        "cause": "इस पत्ती पर किसी रोग का लक्षण नहीं मिला।",
+        "agent": "आलू की यह पत्ती स्वस्थ दिख रही है। इस फोटो में कोई धब्बा, फफूंदी, रतुआ या वायरस का संकेत नहीं है।",
+        "symptoms": [
+          "समान हरा रंग",
+          "इस फोटो में फैलते हुए धब्बे, सफेद पाउडर या मुरझाने के लक्षण नहीं हैं"
+        ],
+        "precautions": [
+          "कंदों के ऊपर मिट्टी चढ़ाएं और प्रमाणित बीज का उपयोग करें ताकि झुलसा और पपड़ी रोग कम हों।",
+          "पौधे की जड़ों के पास मिट्टी में पानी दें, पत्तियों पर नहीं, और सुबह के समय सिंचाई करें ताकि शाम तक पौधे सूख जाएं।",
+          "हवा के बहाव के लिए पौधों के बीच पर्याप्त दूरी रखें।",
+          "सप्ताह में दो बार निचली पत्तियों की जांच करें। अधिकतर रोग वहीं से शुरू होते हैं।"
+        ],
+        "treatment": [
+          "किसी छिड़काव की आवश्यकता नहीं है। वर्तमान देखभाल जारी रखें और किसी पत्ती पर धब्बा दिखते ही उसे हटा दें।"
+        ]
+      },
+      "Healthy Raspberry Plant": {
+        "crop": "रसभरी",
+        "disease": "स्वस्थ",
+        "healthy": true,
+        "severity": "none",
+        "cause": "इस पत्ती पर किसी रोग का लक्षण नहीं मिला।",
+        "agent": "रसभरी की यह पत्ती स्वस्थ दिख रही है। इस फोटो में कोई धब्बा, फफूंदी, रतुआ या वायरस का संकेत नहीं है।",
+        "symptoms": [
+          "समान हरा रंग",
+          "इस फोटो में फैलते हुए धब्बे, सफेद पाउडर या मुरझाने के लक्षण नहीं हैं"
+        ],
+        "precautions": [
+          "फल आने के बाद पुरानी टहनियों को काट दें ताकि अगले साल की टहनियों को हवा और धूप मिले।",
+          "पौधे की जड़ों के पास मिट्टी में पानी दें, पत्तियों पर नहीं, और सुबह के समय सिंचाई करें ताकि शाम तक पौधे सूख जाएं।",
+          "हवा के बहाव के लिए पौधों के बीच पर्याप्त दूरी रखें।",
+          "सप्ताह में दो बार निचली पत्तियों की जांच करें। अधिकतर रोग वहीं से शुरू होते हैं।"
+        ],
+        "treatment": [
+          "किसी छिड़काव की आवश्यकता नहीं है। वर्तमान देखभाल जारी रखें और किसी पत्ती पर धब्बा दिखते ही उसे हटा दें।"
+        ]
+      },
+      "Healthy Soybean Plant": {
+        "crop": "सोयाबीन",
+        "disease": "स्वस्थ",
+        "healthy": true,
+        "severity": "none",
+        "cause": "इस पत्ती पर किसी रोग का लक्षण नहीं मिला।",
+        "agent": "सोयाबीन की यह पत्ती स्वस्थ दिख रही है। इस फोटो में कोई धब्बा, फफूंदी, रतुआ या वायरस का संकेत नहीं है।",
+        "symptoms": [
+          "समान हरा रंग",
+          "इस फोटो में फैलते हुए धब्बे, सफेद पाउडर या मुरझाने के लक्षण नहीं हैं"
+        ],
+        "precautions": [
+          "घास कुल की फसलों के साथ फसल चक्र अपनाएं और पत्तियां गीली होने पर खेत में काम न करें।",
+          "पौधे की जड़ों के पास मिट्टी में पानी दें, पत्तियों पर नहीं, और सुबह के समय सिंचाई करें ताकि शाम तक पौधे सूख जाएं।",
+          "हवा के बहाव के लिए पौधों के बीच पर्याप्त दूरी रखें।",
+          "सप्ताह में दो बार निचली पत्तियों की जांच करें। अधिकतर रोग वहीं से शुरू होते हैं।"
+        ],
+        "treatment": [
+          "किसी छिड़काव की आवश्यकता नहीं है। वर्तमान देखभाल जारी रखें और किसी पत्ती पर धब्बा दिखते ही उसे हटा दें।"
+        ]
+      },
+      "Squash with Powdery Mildew": {
+        "crop": "कद्दू / स्क्वैश",
+        "disease": "चूर्णिल आसिता (पाउडरी मिल्ड्यू)",
+        "healthy": false,
+        "severity": "moderate",
+        "cause": "पाउडरी मिल्ड्यू फफूंद, जो रातें ठंडी होने और पत्तियों की भीड़ बढ़ने पर कद्दू व खीरा कुल की फसलों में आम है।",
+        "agent": "सबसे करीबी मिलान स्क्वैश का पाउडरी मिल्ड्यू है। पुरानी पत्तियों पर सफेद पाउडर शुरू होकर उन्हें पीला और सूखा कर देता है।",
+        "symptoms": [
+          "आमतौर पर पहले ऊपरी सतह पर सफेद पाउडर जैसे धब्बे",
+          "पुरानी पत्तियों का पीला होकर सूखना",
+          "पत्तियां कम होने पर फलों में धूप से झुलसन"
+        ],
+        "precautions": [
+          "पौधों के बीच पर्याप्त दूरी रखें ताकि पत्तियां आपस में न दबें।",
+          "अगली बार मिल्ड्यू-सहनशील किस्में उगाएं।",
+          "सुबह के समय जड़ों के पास पानी दें।",
+          "अधिक सफेद परत वाली सबसे पुरानी पत्तियां हटा दें।"
+        ],
+        "treatment": [
+          "लेबल की अनुमति होने पर पोटेशियम बाइकार्बोनेट, बागवानी तेल या घुलनशील सल्फर का उपयोग करें। लगभग 32°C से अधिक तापमान में सल्फर न छिड़कें और सल्फर को तेल में न मिलाएं।",
+          "फल खाने योग्य रहते हैं; फसल पूरी होने तक शेष पत्तियों को बचाए रखें।"
+        ]
+      },
+      "Strawberry with Leaf Scorch": {
+        "crop": "स्ट्रॉबेरी",
+        "disease": "पत्ती झुलसा (लीफ स्कॉर्च)",
+        "healthy": false,
+        "severity": "moderate",
+        "cause": "डिप्लोकार्पन अर्लियानम (Diplocarpon earlianum) फफूंद, जो गीली क्यारियों की पुरानी पत्तियों में पनपती है।",
+        "agent": "सबसे करीबी मिलान स्ट्रॉबेरी का लीफ स्कॉर्च है। कई छोटे बैंगनी धब्बे आपस में मिलकर पत्ती को जला हुआ दिखाते हैं।",
+        "symptoms": [
+          "बहुत छोटे बैंगनी धब्बे जिनका केंद्र सफेद नहीं होता",
+          "धब्बे मिलकर जले हुए सूखे हिस्से बनाते हैं",
+          "पौधे की ताकत कम होना और फल घटना"
+        ],
+        "precautions": [
+          "तुड़ाई के बाद पुरानी पत्तियों को हटाकर क्यारी का नवीनीकरण करें।",
+          "पुआल की मल्च बिछाएं ताकि फल और पत्तियां गीली मिट्टी से दूर रहें।",
+          "पौधों के बीच जगह रखें ताकि क्यारी जल्दी सूख सके।",
+          "शाम को ऊपर से पानी न दें।"
+        ],
+        "treatment": [
+          "झुलसी हुई पत्तियों को काटकर नष्ट करें; मध्य भाग से नई पत्तियां निकल आएंगी।",
+          "यदि हर साल यह समस्या हो, तो नई जगह पर स्वस्थ पौधों से नई क्यारी लगाएं।"
+        ]
+      },
+      "Healthy Strawberry Plant": {
+        "crop": "स्ट्रॉबेरी",
+        "disease": "स्वस्थ",
+        "healthy": true,
+        "severity": "none",
+        "cause": "इस पत्ती पर किसी रोग का लक्षण नहीं मिला।",
+        "agent": "स्ट्रॉबेरी की यह पत्ती स्वस्थ दिख रही है। इस फोटो में कोई धब्बा, फफूंदी, रतुआ या वायरस का संकेत नहीं है।",
+        "symptoms": [
+          "समान हरा रंग",
+          "इस फोटो में फैलते हुए धब्बे, सफेद पाउडर या मुरझाने के लक्षण नहीं हैं"
+        ],
+        "precautions": [
+          "तुड़ाई के बाद पुरानी पत्तियां हटा दें और फलों के नीचे मल्च बनाए रखें।",
+          "पौधे की जड़ों के पास मिट्टी में पानी दें, पत्तियों पर नहीं, और सुबह के समय सिंचाई करें ताकि शाम तक पौधे सूख जाएं।",
+          "हवा के बहाव के लिए पौधों के बीच पर्याप्त दूरी रखें।",
+          "सप्ताह में दो बार निचली पत्तियों की जांच करें। अधिकतर रोग वहीं से शुरू होते हैं।"
+        ],
+        "treatment": [
+          "किसी छिड़काव की आवश्यकता नहीं है। वर्तमान देखभाल जारी रखें और किसी पत्ती पर धब्बा दिखते ही उसे हटा दें।"
+        ]
+      },
+      "Tomato with Bacterial Spot": {
+        "crop": "टमाटर",
+        "disease": "जीवाणु धब्बा रोग (बैक्टीरियल स्पॉट)",
+        "healthy": false,
+        "severity": "high",
+        "cause": "ज़ैंथोमोनास (Xanthomonas) जीवाणु, जो पानी के छींटों, औजारों और कभी-कभी बीजों से फैलता है।",
+        "agent": "सबसे करीबी मिलान टमाटर का बैक्टीरियल स्पॉट है। पहले छोटे चिकने धब्बे बनते हैं जो गहरे हो जाते हैं और फलों पर उभरे दाग पड़ते हैं।",
+        "symptoms": [
+          "पीले किनारे वाले छोटे पानी भीगे पत्ती धब्बे",
+          "पत्तियों का फटना और झड़ना",
+          "हरे व पके फलों पर उभरे खुरदरे धब्बे"
+        ],
+        "precautions": [
+          "ऊपर से सिंचाई बंद करें; ड्रिप या जड़ के पास पानी दें।",
+          "पौधे गीले होने पर छंटाई या बंधाई न करें।",
+          "मिट्टी के छींटे रोकने के लिए मल्चिंग करें।",
+          "दो साल तक टमाटर व मिर्च का फसल चक्र अपनाएं और रोगी फल से बीज न रखें।"
+        ],
+        "treatment": [
+          "यदि कुछ ही पौधे बीमार हैं, तो उन्हें हटाकर नष्ट कर दें।",
+          "स्वस्थ नई पत्तियों पर संक्रमण धीमा करने के लिए कॉपर छिड़काव उपयोगी हो सकता है, लेकिन पुराने धब्बे नहीं मिटते। लेबल के अनुसार उपयोग करें।",
+          "कम दाग वाले फल का दाग काटकर खाया जा सकता है; नुकसान केवल छिलके पर होता है।"
+        ]
+      },
+      "Tomato with Early Blight": {
+        "crop": "टमाटर",
+        "disease": "अगेती झुलसा (अर्ली ब्लाइट)",
+        "healthy": false,
+        "severity": "moderate",
+        "cause": "ऑल्टरनेरिया सोलानी (Alternaria solani) फफूंद। यह सूखे या कमजोर मिट्टी से तनावग्रस्त पुरानी निचली पत्तियों पर शुरू होती है।",
+        "agent": "सबसे करीबी मिलान टमाटर का अर्ली ब्लाइट है। निचली पत्तियों पर छल्लों वाले भूरे धब्बे शुरू होकर ऊपर की ओर बढ़ते हैं।",
+        "symptoms": [
+          "संकेंद्रित छल्लों वाले भूरे धब्बे",
+          "प्रत्येक धब्बे के चारों ओर पीला ऊतक",
+          "निचली पत्तियां पहले सूखना, कभी-कभी तने पर गहरा दाग"
+        ],
+        "precautions": [
+          "पौधों को सहारा दें और मिट्टी को छूने वाली पत्तियां हटा दें।",
+          "गहरी मल्चिंग करें।",
+          "नियमित समय पर जड़ों के पास पानी दें।",
+          "फसल चक्र अपनाएं; टमाटर या आलू के बाद तुरंत टमाटर न लगाएं।"
+        ],
+        "treatment": [
+          "सूखी सुबह में धब्बेदार निचली पत्तियां तोड़कर नष्ट करें।",
+          "ऊपरी हिस्सा स्वस्थ रहते हुए अर्ली ब्लाइट के लिए मान्य फफूंदनाशी नई पत्तियों की रक्षा करता है।",
+          "ऊपरी पत्तियां स्वस्थ रहने पर पौधा फल पका सकता है।"
+        ]
+      },
+      "Tomato with Late Blight": {
+        "crop": "टमाटर",
+        "disease": "पछेती झुलसा (लेट ब्लाइट)",
+        "healthy": false,
+        "severity": "urgent",
+        "cause": "फाइटोफ्थोरा इन्फेस्टन्स (Phytophthora infestans) जल-फफूंद, जो आलू में भी लेट ब्लाइट फैलाती है। ठंडा व गीला मौसम इसे बढ़ाता है।",
+        "agent": "सबसे करीबी मिलान टमाटर का लेट ब्लाइट है। इसे अति आवश्यक मानें। पत्तियों पर बड़े चिकने भूरे-हरे धब्बे तेजी से फैलते हैं और नम हवा में नीचे सफेद फफूंदी दिखती है।",
+        "symptoms": [
+          "पत्तियों पर बड़े चिकने पानी भीगे धब्बे",
+          "तनों पर गहरे काले-भूरे घाव",
+          "सुबह पत्ती के नीचे सफेद फफूंदी",
+          "फलों पर सख्त भूरा सड़न"
+        ],
+        "precautions": [
+          "संक्रमित पौधों को आज ही उखाड़कर थैले में डालकर नष्ट करें; खाद में न डालें।",
+          "ऊपर से पानी न दें और सड़े फल बगीचे में न छोड़ें।",
+          "आस-पास के आलू के पौधों की भी जांच करें क्योंकि यह दोनों में फैलता है।",
+          "अगले मौसम में पौधों को अधिक दूरी और पूरी धूप दें।"
+        ],
+        "treatment": [
+          "गल रहे पौधे को छिड़काव से नहीं बचाया जा सकता; उसे हटाना बाकी बगीचे को बचाता है।",
+          "यदि गीला मौसम जारी है, तो केवल अभी स्वस्थ पौधों पर लेट ब्लाइट के लिए मान्य उत्पाद का उपयोग स्थानीय कृषि सलाह के अनुसार करें।",
+          "बीमार पौधे से तोड़े गए हरे फल भी सड़ सकते हैं; जल्दी उपयोग करें या भूरे धब्बे दिखने पर फेंक दें।"
+        ]
+      },
+      "Tomato with Leaf Mold": {
+        "crop": "टमाटर",
+        "disease": "पत्ती फफूंदी (लीफ मोल्ड)",
+        "healthy": false,
+        "severity": "moderate",
+        "cause": "पासालोरा फुलवा (Passalora fulva) फफूंद। यह मुख्य रूप से ग्रीनहाउस या पॉलीहाउस में 85% से अधिक नमी होने पर होती है।",
+        "agent": "सबसे करीबी मिलान टमाटर का लीफ मोल्ड है। पत्ती के ऊपर पीले चकत्ते और नीचे जैतूनी-भूरे मखमली फफूंद दिखाई देती है।",
+        "symptoms": [
+          "ऊपरी सतह पर हल्के पीले चकत्ते",
+          "निचली सतह पर जैतूनी या भूरा मखमली फफूंद",
+          "पुरानी पत्तियों का झड़ना; फल आमतौर पर सुरक्षित रहते हैं"
+        ],
+        "precautions": [
+          "ग्रीनहाउस या टनल में हवा का वेंटिलेशन बढ़ाएं; यह रोग मुख्यतः अधिक नमी के कारण होता है।",
+          "दूरी और छंटाई रखें ताकि निचली पत्तियों तक हवा पहुंचे।",
+          "सुबह मिट्टी में पानी दें और रात में पत्तियां सूखी रखें।",
+          "संरक्षित खेती के लिए लीफ-मोल्ड प्रतिरोधी किस्में चुनें।"
+        ],
+        "treatment": [
+          "फफूंद लगी पत्तियों को हटाकर पॉलीहाउस से बाहर निकाल दें।",
+          "रात में नमी बनी रहने पर मान्य फफूंदनाशी स्वच्छ पत्तियों को बचा सकता है, हालांकि हवा का बहाव सबसे जरूरी है।"
+        ]
+      },
+      "Tomato with Septoria Leaf Spot": {
+        "crop": "टमाटर",
+        "disease": "सेप्टोरिया पत्ती धब्बा",
+        "healthy": false,
+        "severity": "moderate",
+        "cause": "सेप्टोरिया लाइकोपर्सिसी (Septoria lycopersici) फफूंद। यह पुराने अवशेषों से छींटों द्वारा निचली पत्तियों पर आती है।",
+        "agent": "सबसे करीबी मिलान सेप्टोरिया लीफ स्पॉट है। निचली पत्तियों पर गहरे किनारे और हल्के केंद्र वाले कई छोटे गोल धब्बे दिखाई देते हैं।",
+        "symptoms": [
+          "बहुत सारे छोटे गोल धब्बे",
+          "गहरा किनारा और हल्का केंद्र, कभी-कभी बीच में छोटे काले बिंदु",
+          "नीचे से ऊपर की ओर पत्तियां पीली होकर झड़ना"
+        ],
+        "precautions": [
+          "मल्चिंग करें और जड़ों के पास पानी दें।",
+          "पहला फल सेट होते ही सबसे निचली पत्तियां हटा दें।",
+          "साल के अंत में टमाटर के सभी अवशेष साफ करें।",
+          "क्यारी में फसल चक्र अपनाएं।"
+        ],
+        "treatment": [
+          "सूखे दिन संक्रमित निचली पत्तियों को तोड़कर नष्ट करें।",
+          "बारिश के बाद धब्बे बढ़ने पर मान्य फफूंदनाशी से ऊपरी पत्तियों को सुरक्षित रखें।",
+          "सबसे ऊपर की नई पत्तियां सुरक्षित रहने पर फल पकते रहते हैं।"
+        ]
+      },
+      "Tomato with Spider Mites or Two-spotted Spider Mite": {
+        "crop": "टमाटर",
+        "disease": "मकड़ी माइट (स्पाइडर माइट्स)",
+        "healthy": false,
+        "severity": "high",
+        "cause": "टू-स्पॉटेड स्पाइडर माइट्स (यह फफूंद नहीं बल्कि सूक्ष्म कीट है)। यह गर्म, सूखे और धूल भरे मौसम में तेजी से बढ़ती हैं।",
+        "agent": "सबसे करीबी मिलान स्पाइडर माइट का नुकसान है। पत्तियां बिंदुओं जैसी धुंधली दिखती हैं और पत्ती के नीचे व सिरों पर महीन जाला दिखता है।",
+        "symptoms": [
+          "ऊपरी पत्ती पर बारीक हल्के पीले बिंदु",
+          "पत्तियों का कांस्य जैसा होकर सूखना",
+          "पत्ती के नीचे सूक्ष्म चलते कीट और महीन जाला"
+        ],
+        "precautions": [
+          "टमाटर के पौधों को बहुत सूखा और धूल भरा न रहने दें।",
+          "गर्मियों में हर सप्ताह कुछ पत्तियों के निचले हिस्से की जांच करें।",
+          "ऐसे तेज कीटनाशकों से बचें जो माइट्स के प्राकृतिक शिकारी कीटों को मार देते हैं।"
+        ],
+        "treatment": [
+          "पत्तियों के निचले हिस्से पर तेज पानी की धार से छिड़काव करें और जीवन चक्र तोड़ने के लिए हर कुछ दिन में दोहराएं।",
+          "निचली सतह पर कीटनाशक साबुन या बागवानी तेल का उपयोग किया जा सकता है; अत्यधिक गर्मी में तेल न छिड़कें।",
+          "फफूंदनाशी से कोई लाभ नहीं होगा क्योंकि यह फफूंद रोग नहीं है।"
+        ]
+      },
+      "Tomato with Target Spot": {
+        "crop": "टमाटर",
+        "disease": "टारगेट स्पॉट",
+        "healthy": false,
+        "severity": "moderate",
+        "cause": "कोरिनेस्पोरा कैसीकोला (Corynespora cassiicola) फफूंद, जो गर्म और गीली पत्तियों में बढ़ती है।",
+        "agent": "सबसे करीबी मिलान टारगेट स्पॉट है। पत्तियों पर छल्लेदार भूरे धब्बे बनते हैं और यह पत्तियों व फलों दोनों को प्रभावित कर सकता है।",
+        "symptoms": [
+          "पत्तियों पर छल्लों वाले भूरे धब्बे",
+          "धब्बों का आपस में मिलकर पत्तियां गिराना",
+          "गंभीर संक्रमण में फलों पर धंसे हुए धब्बे"
+        ],
+        "precautions": [
+          "पौधों को सहारा दें और पत्तियों को मिट्टी से दूर रखें।",
+          "टनल में वेंटिलेशन रखें और पत्तियों को देर तक गीला न रहने दें।",
+          "फसल के अवशेष हटा दें क्योंकि फफूंद उन पर जीवित रहती है।"
+        ],
+        "treatment": [
+          "सबसे खराब पत्तियों को हटाकर नष्ट करें।",
+          "यदि पहले भी टारगेट स्पॉट आया है, तो बारिश के दौर के बाद मान्य फफूंदनाशी से नई बढ़वार की सुरक्षा करें।"
+        ]
+      },
+      "Tomato Yellow Leaf Curl Virus": {
+        "crop": "टमाटर",
+        "disease": "पीला पत्ता मरोड़ वायरस (लीफ कर्ल)",
+        "healthy": false,
+        "severity": "urgent",
+        "cause": "टोमैटो येलो लीफ कर्ल वायरस, जो सफेद मक्खी (व्हाइटफ्लाई) से फैलता है। यह छूने से नहीं फैलता।",
+        "agent": "सबसे करीबी मिलान टोमैटो येलो लीफ कर्ल वायरस है। पत्तियां ऊपर की ओर मुड़ती हैं, किनारे पीले पड़ते हैं, पौधा बौना रह जाता है और फल बहुत कम लगते हैं।",
+        "symptoms": [
+          "पत्तियों का कप की तरह ऊपर मुड़ना",
+          "पीले किनारे और छोटी पत्तियां",
+          "पौधे की बढ़वार रुकना और फूल झड़ना"
+        ],
+        "precautions": [
+          "सफेद मक्खी के मौसम में TYLCV-प्रतिरोधी किस्में लगाएं।",
+          "सिल्वर रिफ्लेक्टिव मल्च सफेद मक्खियों को दूर रखने में मदद करती है।",
+          "ऐसे पौधे न लगाएं जिन पर पहले से सफेद मक्खी हो।",
+          "शुरुआती पहचान के लिए पीले चिपचिपे कार्ड (येलो स्टिकी ट्रैप) लगाएं।"
+        ],
+        "treatment": [
+          "संक्रमित पौधों को उखाड़कर हटा दें; वे ठीक नहीं होंगे और सफेद मक्खी उनसे स्वस्थ पौधों में वायरस फैला देगी।",
+          "शेष फसल पर सफेद मक्खी को नियंत्रित करने के लिए पत्ती के नीचे नीम/बागवानी तेल या मान्य कीटनाशक का उपयोग करें। वायरस पर किसी स्प्रे का असर नहीं होता।",
+          "फूल आने तक छोटे पौधों को बारीक कीट-जाली से ढकना सबसे मजबूत बचाव है।"
+        ]
+      },
+      "Tomato Mosaic Virus": {
+        "crop": "टमाटर",
+        "disease": "मोज़ेक वायरस",
+        "healthy": false,
+        "severity": "high",
+        "cause": "टोमैटो मोज़ेक वायरस। यह हाथों, औजारों और तंबाकू के संपर्क से फैलता है।",
+        "agent": "सबसे करीबी मिलान टोमैटो मोज़ेक वायरस है। पत्तियों पर हल्के और गहरे हरे रंग के चितकबरे धब्बे बनते हैं और पत्तियां सिकुड़ या मुड़ सकती हैं।",
+        "symptoms": [
+          "पत्तियों पर हल्का व गहरा हरा मोज़ेक पैटर्न",
+          "संकीर्ण, मुड़ी हुई या सिकुड़ी पत्तियां",
+          "फलों के अंदर भूरे धब्बे दिख सकते हैं"
+        ],
+        "precautions": [
+          "टमाटर को छूने से पहले हाथ और औजार अच्छी तरह धोएं, खासकर यदि कोई तंबाकू का उपयोग करता हो।",
+          "चितकबरे पौधों से कलम न लें।",
+          "मोज़ेक-प्रतिरोधी किस्में चुनें।"
+        ],
+        "treatment": [
+          "संक्रमित पौधे को उखाड़कर नष्ट करें; वायरस को ठीक करने वाला कोई छिड़काव नहीं है।",
+          "अगले पौधे को छूने से पहले चाकू और कैंची को साबुन या 10% ब्लीच घोल से साफ करें, फिर धातु को पानी से धो लें।",
+          "इस पौधे को खाद में न डालें।"
+        ]
+      },
+      "Healthy Tomato Plant": {
+        "crop": "टमाटर",
+        "disease": "स्वस्थ",
+        "healthy": true,
+        "severity": "none",
+        "cause": "इस पत्ती पर किसी रोग का लक्षण नहीं मिला।",
+        "agent": "टमाटर की यह पत्ती स्वस्थ दिख रही है। इस फोटो में कोई धब्बा, फफूंदी, रतुआ या वायरस का संकेत नहीं है।",
+        "symptoms": [
+          "समान हरा रंग",
+          "इस फोटो में फैलते हुए धब्बे, सफेद पाउडर या मुरझाने के लक्षण नहीं हैं"
+        ],
+        "precautions": [
+          "पौधे को सहारा दें, मिट्टी पर मल्च बिछाएं और जमीन को छूने वाली निचली पत्तियां हटा दें।",
+          "पौधे की जड़ों के पास मिट्टी में पानी दें, पत्तियों पर नहीं, और सुबह के समय सिंचाई करें ताकि शाम तक पौधे सूख जाएं।",
+          "हवा के बहाव के लिए पौधों के बीच पर्याप्त दूरी रखें।",
+          "सप्ताह में दो बार निचली पत्तियों की जांच करें। अधिकतर रोग वहीं से शुरू होते हैं।"
+        ],
+        "treatment": [
+          "किसी छिड़काव की आवश्यकता नहीं है। वर्तमान देखभाल जारी रखें और किसी पत्ती पर धब्बा दिखते ही उसे हटा दें।"
+        ]
+      }
+    }
+  }
+}
